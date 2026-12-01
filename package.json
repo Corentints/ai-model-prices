@@ -1,6 +1,6 @@
 {
   "name": "ai-model-prices",
-  "version": "2026.11.30",
+  "version": "2026.12.1",
   "description": "Typed AI model pricing and capabilities data, auto-updated from models.dev",
   "keywords": [
     "ai",
@@ -41,274 +41,54 @@
         "default": "./dist/async.js"
       }
     },
-    "./xai": {
+    "./bee": {
       "import": {
-        "types": "./dist/adapters/xai.d.mts",
-        "default": "./dist/adapters/xai.mjs"
+        "types": "./dist/adapters/bee.d.mts",
+        "default": "./dist/adapters/bee.mjs"
       },
       "require": {
-        "types": "./dist/adapters/xai.d.ts",
-        "default": "./dist/adapters/xai.js"
+        "types": "./dist/adapters/bee.d.ts",
+        "default": "./dist/adapters/bee.js"
       }
     },
-    "./aki-io": {
+    "./xiaomi-token-plan-sgp": {
       "import": {
-        "types": "./dist/adapters/aki-io.d.mts",
-        "default": "./dist/adapters/aki-io.mjs"
+        "types": "./dist/adapters/xiaomi-token-plan-sgp.d.mts",
+        "default": "./dist/adapters/xiaomi-token-plan-sgp.mjs"
       },
       "require": {
-        "types": "./dist/adapters/aki-io.d.ts",
-        "default": "./dist/adapters/aki-io.js"
+        "types": "./dist/adapters/xiaomi-token-plan-sgp.d.ts",
+        "default": "./dist/adapters/xiaomi-token-plan-sgp.js"
       }
     },
-    "./coralbricks": {
+    "./prime": {
       "import": {
-        "types": "./dist/adapters/coralbricks.d.mts",
-        "default": "./dist/adapters/coralbricks.mjs"
+        "types": "./dist/adapters/prime.d.mts",
+        "default": "./dist/adapters/prime.mjs"
       },
       "require": {
-        "types": "./dist/adapters/coralbricks.d.ts",
-        "default": "./dist/adapters/coralbricks.js"
+        "types": "./dist/adapters/prime.d.ts",
+        "default": "./dist/adapters/prime.js"
       }
     },
-    "./io-net": {
+    "./munito-eu": {
       "import": {
-        "types": "./dist/adapters/io-net.d.mts",
-        "default": "./dist/adapters/io-net.mjs"
+        "types": "./dist/adapters/munito-eu.d.mts",
+        "default": "./dist/adapters/munito-eu.mjs"
       },
       "require": {
-        "types": "./dist/adapters/io-net.d.ts",
-        "default": "./dist/adapters/io-net.js"
+        "types": "./dist/adapters/munito-eu.d.ts",
+        "default": "./dist/adapters/munito-eu.js"
       }
     },
-    "./salad-cloud": {
+    "./mistral": {
       "import": {
-        "types": "./dist/adapters/salad-cloud.d.mts",
-        "default": "./dist/adapters/salad-cloud.mjs"
+        "types": "./dist/adapters/mistral.d.mts",
+        "default": "./dist/adapters/mistral.mjs"
       },
       "require": {
-        "types": "./dist/adapters/salad-cloud.d.ts",
-        "default": "./dist/adapters/salad-cloud.js"
-      }
-    },
-    "./jzstoken": {
-      "import": {
-        "types": "./dist/adapters/jzstoken.d.mts",
-        "default": "./dist/adapters/jzstoken.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/jzstoken.d.ts",
-        "default": "./dist/adapters/jzstoken.js"
-      }
-    },
-    "./xiaomi-token-plan-cn": {
-      "import": {
-        "types": "./dist/adapters/xiaomi-token-plan-cn.d.mts",
-        "default": "./dist/adapters/xiaomi-token-plan-cn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/xiaomi-token-plan-cn.d.ts",
-        "default": "./dist/adapters/xiaomi-token-plan-cn.js"
-      }
-    },
-    "./melious": {
-      "import": {
-        "types": "./dist/adapters/melious.d.mts",
-        "default": "./dist/adapters/melious.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/melious.d.ts",
-        "default": "./dist/adapters/melious.js"
-      }
-    },
-    "./friendli": {
-      "import": {
-        "types": "./dist/adapters/friendli.d.mts",
-        "default": "./dist/adapters/friendli.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/friendli.d.ts",
-        "default": "./dist/adapters/friendli.js"
-      }
-    },
-    "./opencode-go": {
-      "import": {
-        "types": "./dist/adapters/opencode-go.d.mts",
-        "default": "./dist/adapters/opencode-go.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/opencode-go.d.ts",
-        "default": "./dist/adapters/opencode-go.js"
-      }
-    },
-    "./runcrate": {
-      "import": {
-        "types": "./dist/adapters/runcrate.d.mts",
-        "default": "./dist/adapters/runcrate.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/runcrate.d.ts",
-        "default": "./dist/adapters/runcrate.js"
-      }
-    },
-    "./mallard": {
-      "import": {
-        "types": "./dist/adapters/mallard.d.mts",
-        "default": "./dist/adapters/mallard.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/mallard.d.ts",
-        "default": "./dist/adapters/mallard.js"
-      }
-    },
-    "./alibaba-cn": {
-      "import": {
-        "types": "./dist/adapters/alibaba-cn.d.mts",
-        "default": "./dist/adapters/alibaba-cn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/alibaba-cn.d.ts",
-        "default": "./dist/adapters/alibaba-cn.js"
-      }
-    },
-    "./inferris": {
-      "import": {
-        "types": "./dist/adapters/inferris.d.mts",
-        "default": "./dist/adapters/inferris.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inferris.d.ts",
-        "default": "./dist/adapters/inferris.js"
-      }
-    },
-    "./perplexity-agent": {
-      "import": {
-        "types": "./dist/adapters/perplexity-agent.d.mts",
-        "default": "./dist/adapters/perplexity-agent.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/perplexity-agent.d.ts",
-        "default": "./dist/adapters/perplexity-agent.js"
-      }
-    },
-    "./google-vertex": {
-      "import": {
-        "types": "./dist/adapters/google-vertex.d.mts",
-        "default": "./dist/adapters/google-vertex.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/google-vertex.d.ts",
-        "default": "./dist/adapters/google-vertex.js"
-      }
-    },
-    "./inco": {
-      "import": {
-        "types": "./dist/adapters/inco.d.mts",
-        "default": "./dist/adapters/inco.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inco.d.ts",
-        "default": "./dist/adapters/inco.js"
-      }
-    },
-    "./impossibl": {
-      "import": {
-        "types": "./dist/adapters/impossibl.d.mts",
-        "default": "./dist/adapters/impossibl.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/impossibl.d.ts",
-        "default": "./dist/adapters/impossibl.js"
-      }
-    },
-    "./ezkielyna": {
-      "import": {
-        "types": "./dist/adapters/ezkielyna.d.mts",
-        "default": "./dist/adapters/ezkielyna.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ezkielyna.d.ts",
-        "default": "./dist/adapters/ezkielyna.js"
-      }
-    },
-    "./pareto": {
-      "import": {
-        "types": "./dist/adapters/pareto.d.mts",
-        "default": "./dist/adapters/pareto.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/pareto.d.ts",
-        "default": "./dist/adapters/pareto.js"
-      }
-    },
-    "./humain": {
-      "import": {
-        "types": "./dist/adapters/humain.d.mts",
-        "default": "./dist/adapters/humain.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/humain.d.ts",
-        "default": "./dist/adapters/humain.js"
-      }
-    },
-    "./doubleword": {
-      "import": {
-        "types": "./dist/adapters/doubleword.d.mts",
-        "default": "./dist/adapters/doubleword.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/doubleword.d.ts",
-        "default": "./dist/adapters/doubleword.js"
-      }
-    },
-    "./wandb": {
-      "import": {
-        "types": "./dist/adapters/wandb.d.mts",
-        "default": "./dist/adapters/wandb.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/wandb.d.ts",
-        "default": "./dist/adapters/wandb.js"
-      }
-    },
-    "./boundless": {
-      "import": {
-        "types": "./dist/adapters/boundless.d.mts",
-        "default": "./dist/adapters/boundless.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/boundless.d.ts",
-        "default": "./dist/adapters/boundless.js"
-      }
-    },
-    "./sparrowcodes": {
-      "import": {
-        "types": "./dist/adapters/sparrowcodes.d.mts",
-        "default": "./dist/adapters/sparrowcodes.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sparrowcodes.d.ts",
-        "default": "./dist/adapters/sparrowcodes.js"
-      }
-    },
-    "./outerlabs": {
-      "import": {
-        "types": "./dist/adapters/outerlabs.d.mts",
-        "default": "./dist/adapters/outerlabs.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/outerlabs.d.ts",
-        "default": "./dist/adapters/outerlabs.js"
-      }
-    },
-    "./zhipuai-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/zhipuai-coding-plan.d.mts",
-        "default": "./dist/adapters/zhipuai-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zhipuai-coding-plan.d.ts",
-        "default": "./dist/adapters/zhipuai-coding-plan.js"
+        "types": "./dist/adapters/mistral.d.ts",
+        "default": "./dist/adapters/mistral.js"
       }
     },
     "./databricks": {
@@ -321,54 +101,24 @@
         "default": "./dist/adapters/databricks.js"
       }
     },
-    "./isoquant": {
+    "./evroc": {
       "import": {
-        "types": "./dist/adapters/isoquant.d.mts",
-        "default": "./dist/adapters/isoquant.mjs"
+        "types": "./dist/adapters/evroc.d.mts",
+        "default": "./dist/adapters/evroc.mjs"
       },
       "require": {
-        "types": "./dist/adapters/isoquant.d.ts",
-        "default": "./dist/adapters/isoquant.js"
+        "types": "./dist/adapters/evroc.d.ts",
+        "default": "./dist/adapters/evroc.js"
       }
     },
-    "./nebius": {
+    "./tokenify": {
       "import": {
-        "types": "./dist/adapters/nebius.d.mts",
-        "default": "./dist/adapters/nebius.mjs"
+        "types": "./dist/adapters/tokenify.d.mts",
+        "default": "./dist/adapters/tokenify.mjs"
       },
       "require": {
-        "types": "./dist/adapters/nebius.d.ts",
-        "default": "./dist/adapters/nebius.js"
-      }
-    },
-    "./fortytwo": {
-      "import": {
-        "types": "./dist/adapters/fortytwo.d.mts",
-        "default": "./dist/adapters/fortytwo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/fortytwo.d.ts",
-        "default": "./dist/adapters/fortytwo.js"
-      }
-    },
-    "./frogbot": {
-      "import": {
-        "types": "./dist/adapters/frogbot.d.mts",
-        "default": "./dist/adapters/frogbot.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/frogbot.d.ts",
-        "default": "./dist/adapters/frogbot.js"
-      }
-    },
-    "./mixlayer": {
-      "import": {
-        "types": "./dist/adapters/mixlayer.d.mts",
-        "default": "./dist/adapters/mixlayer.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/mixlayer.d.ts",
-        "default": "./dist/adapters/mixlayer.js"
+        "types": "./dist/adapters/tokenify.d.ts",
+        "default": "./dist/adapters/tokenify.js"
       }
     },
     "./empiriolabs": {
@@ -381,6 +131,56 @@
         "default": "./dist/adapters/empiriolabs.js"
       }
     },
+    "./poe": {
+      "import": {
+        "types": "./dist/adapters/poe.d.mts",
+        "default": "./dist/adapters/poe.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/poe.d.ts",
+        "default": "./dist/adapters/poe.js"
+      }
+    },
+    "./opper": {
+      "import": {
+        "types": "./dist/adapters/opper.d.mts",
+        "default": "./dist/adapters/opper.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/opper.d.ts",
+        "default": "./dist/adapters/opper.js"
+      }
+    },
+    "./lithosai": {
+      "import": {
+        "types": "./dist/adapters/lithosai.d.mts",
+        "default": "./dist/adapters/lithosai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/lithosai.d.ts",
+        "default": "./dist/adapters/lithosai.js"
+      }
+    },
+    "./adzuki": {
+      "import": {
+        "types": "./dist/adapters/adzuki.d.mts",
+        "default": "./dist/adapters/adzuki.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/adzuki.d.ts",
+        "default": "./dist/adapters/adzuki.js"
+      }
+    },
+    "./xiaomi-token-plan-cn": {
+      "import": {
+        "types": "./dist/adapters/xiaomi-token-plan-cn.d.mts",
+        "default": "./dist/adapters/xiaomi-token-plan-cn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/xiaomi-token-plan-cn.d.ts",
+        "default": "./dist/adapters/xiaomi-token-plan-cn.js"
+      }
+    },
     "./ruapi": {
       "import": {
         "types": "./dist/adapters/ruapi.d.mts",
@@ -391,424 +191,14 @@
         "default": "./dist/adapters/ruapi.js"
       }
     },
-    "./google-vertex-anthropic": {
+    "./stackit": {
       "import": {
-        "types": "./dist/adapters/google-vertex-anthropic.d.mts",
-        "default": "./dist/adapters/google-vertex-anthropic.mjs"
+        "types": "./dist/adapters/stackit.d.mts",
+        "default": "./dist/adapters/stackit.mjs"
       },
       "require": {
-        "types": "./dist/adapters/google-vertex-anthropic.d.ts",
-        "default": "./dist/adapters/google-vertex-anthropic.js"
-      }
-    },
-    "./zenifra": {
-      "import": {
-        "types": "./dist/adapters/zenifra.d.mts",
-        "default": "./dist/adapters/zenifra.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zenifra.d.ts",
-        "default": "./dist/adapters/zenifra.js"
-      }
-    },
-    "./aiand": {
-      "import": {
-        "types": "./dist/adapters/aiand.d.mts",
-        "default": "./dist/adapters/aiand.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/aiand.d.ts",
-        "default": "./dist/adapters/aiand.js"
-      }
-    },
-    "./reflection": {
-      "import": {
-        "types": "./dist/adapters/reflection.d.mts",
-        "default": "./dist/adapters/reflection.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/reflection.d.ts",
-        "default": "./dist/adapters/reflection.js"
-      }
-    },
-    "./klokintegration": {
-      "import": {
-        "types": "./dist/adapters/klokintegration.d.mts",
-        "default": "./dist/adapters/klokintegration.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/klokintegration.d.ts",
-        "default": "./dist/adapters/klokintegration.js"
-      }
-    },
-    "./cortecs": {
-      "import": {
-        "types": "./dist/adapters/cortecs.d.mts",
-        "default": "./dist/adapters/cortecs.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cortecs.d.ts",
-        "default": "./dist/adapters/cortecs.js"
-      }
-    },
-    "./cerebras": {
-      "import": {
-        "types": "./dist/adapters/cerebras.d.mts",
-        "default": "./dist/adapters/cerebras.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cerebras.d.ts",
-        "default": "./dist/adapters/cerebras.js"
-      }
-    },
-    "./huawei-maas": {
-      "import": {
-        "types": "./dist/adapters/huawei-maas.d.mts",
-        "default": "./dist/adapters/huawei-maas.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/huawei-maas.d.ts",
-        "default": "./dist/adapters/huawei-maas.js"
-      }
-    },
-    "./xpersona": {
-      "import": {
-        "types": "./dist/adapters/xpersona.d.mts",
-        "default": "./dist/adapters/xpersona.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/xpersona.d.ts",
-        "default": "./dist/adapters/xpersona.js"
-      }
-    },
-    "./cheapaimodel": {
-      "import": {
-        "types": "./dist/adapters/cheapaimodel.d.mts",
-        "default": "./dist/adapters/cheapaimodel.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cheapaimodel.d.ts",
-        "default": "./dist/adapters/cheapaimodel.js"
-      }
-    },
-    "./submodel": {
-      "import": {
-        "types": "./dist/adapters/submodel.d.mts",
-        "default": "./dist/adapters/submodel.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/submodel.d.ts",
-        "default": "./dist/adapters/submodel.js"
-      }
-    },
-    "./tokengo": {
-      "import": {
-        "types": "./dist/adapters/tokengo.d.mts",
-        "default": "./dist/adapters/tokengo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tokengo.d.ts",
-        "default": "./dist/adapters/tokengo.js"
-      }
-    },
-    "./vancine": {
-      "import": {
-        "types": "./dist/adapters/vancine.d.mts",
-        "default": "./dist/adapters/vancine.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/vancine.d.ts",
-        "default": "./dist/adapters/vancine.js"
-      }
-    },
-    "./morph": {
-      "import": {
-        "types": "./dist/adapters/morph.d.mts",
-        "default": "./dist/adapters/morph.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/morph.d.ts",
-        "default": "./dist/adapters/morph.js"
-      }
-    },
-    "./xxapi": {
-      "import": {
-        "types": "./dist/adapters/xxapi.d.mts",
-        "default": "./dist/adapters/xxapi.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/xxapi.d.ts",
-        "default": "./dist/adapters/xxapi.js"
-      }
-    },
-    "./scnet-token-plan": {
-      "import": {
-        "types": "./dist/adapters/scnet-token-plan.d.mts",
-        "default": "./dist/adapters/scnet-token-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/scnet-token-plan.d.ts",
-        "default": "./dist/adapters/scnet-token-plan.js"
-      }
-    },
-    "./cheapllm": {
-      "import": {
-        "types": "./dist/adapters/cheapllm.d.mts",
-        "default": "./dist/adapters/cheapllm.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cheapllm.d.ts",
-        "default": "./dist/adapters/cheapllm.js"
-      }
-    },
-    "./neosmith": {
-      "import": {
-        "types": "./dist/adapters/neosmith.d.mts",
-        "default": "./dist/adapters/neosmith.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/neosmith.d.ts",
-        "default": "./dist/adapters/neosmith.js"
-      }
-    },
-    "./abacus": {
-      "import": {
-        "types": "./dist/adapters/abacus.d.mts",
-        "default": "./dist/adapters/abacus.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/abacus.d.ts",
-        "default": "./dist/adapters/abacus.js"
-      }
-    },
-    "./unbiased": {
-      "import": {
-        "types": "./dist/adapters/unbiased.d.mts",
-        "default": "./dist/adapters/unbiased.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/unbiased.d.ts",
-        "default": "./dist/adapters/unbiased.js"
-      }
-    },
-    "./togetherai": {
-      "import": {
-        "types": "./dist/adapters/togetherai.d.mts",
-        "default": "./dist/adapters/togetherai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/togetherai.d.ts",
-        "default": "./dist/adapters/togetherai.js"
-      }
-    },
-    "./baseten": {
-      "import": {
-        "types": "./dist/adapters/baseten.d.mts",
-        "default": "./dist/adapters/baseten.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/baseten.d.ts",
-        "default": "./dist/adapters/baseten.js"
-      }
-    },
-    "./crusoe": {
-      "import": {
-        "types": "./dist/adapters/crusoe.d.mts",
-        "default": "./dist/adapters/crusoe.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/crusoe.d.ts",
-        "default": "./dist/adapters/crusoe.js"
-      }
-    },
-    "./watt": {
-      "import": {
-        "types": "./dist/adapters/watt.d.mts",
-        "default": "./dist/adapters/watt.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/watt.d.ts",
-        "default": "./dist/adapters/watt.js"
-      }
-    },
-    "./wally": {
-      "import": {
-        "types": "./dist/adapters/wally.d.mts",
-        "default": "./dist/adapters/wally.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/wally.d.ts",
-        "default": "./dist/adapters/wally.js"
-      }
-    },
-    "./ollama-cloud": {
-      "import": {
-        "types": "./dist/adapters/ollama-cloud.d.mts",
-        "default": "./dist/adapters/ollama-cloud.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ollama-cloud.d.ts",
-        "default": "./dist/adapters/ollama-cloud.js"
-      }
-    },
-    "./engy": {
-      "import": {
-        "types": "./dist/adapters/engy.d.mts",
-        "default": "./dist/adapters/engy.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/engy.d.ts",
-        "default": "./dist/adapters/engy.js"
-      }
-    },
-    "./arcee": {
-      "import": {
-        "types": "./dist/adapters/arcee.d.mts",
-        "default": "./dist/adapters/arcee.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/arcee.d.ts",
-        "default": "./dist/adapters/arcee.js"
-      }
-    },
-    "./abliteration-ai": {
-      "import": {
-        "types": "./dist/adapters/abliteration-ai.d.mts",
-        "default": "./dist/adapters/abliteration-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/abliteration-ai.d.ts",
-        "default": "./dist/adapters/abliteration-ai.js"
-      }
-    },
-    "./edenai": {
-      "import": {
-        "types": "./dist/adapters/edenai.d.mts",
-        "default": "./dist/adapters/edenai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/edenai.d.ts",
-        "default": "./dist/adapters/edenai.js"
-      }
-    },
-    "./novita-ai": {
-      "import": {
-        "types": "./dist/adapters/novita-ai.d.mts",
-        "default": "./dist/adapters/novita-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/novita-ai.d.ts",
-        "default": "./dist/adapters/novita-ai.js"
-      }
-    },
-    "./sagg": {
-      "import": {
-        "types": "./dist/adapters/sagg.d.mts",
-        "default": "./dist/adapters/sagg.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sagg.d.ts",
-        "default": "./dist/adapters/sagg.js"
-      }
-    },
-    "./entrim": {
-      "import": {
-        "types": "./dist/adapters/entrim.d.mts",
-        "default": "./dist/adapters/entrim.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/entrim.d.ts",
-        "default": "./dist/adapters/entrim.js"
-      }
-    },
-    "./amazon-bedrock": {
-      "import": {
-        "types": "./dist/adapters/amazon-bedrock.d.mts",
-        "default": "./dist/adapters/amazon-bedrock.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/amazon-bedrock.d.ts",
-        "default": "./dist/adapters/amazon-bedrock.js"
-      }
-    },
-    "./unrestricted": {
-      "import": {
-        "types": "./dist/adapters/unrestricted.d.mts",
-        "default": "./dist/adapters/unrestricted.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/unrestricted.d.ts",
-        "default": "./dist/adapters/unrestricted.js"
-      }
-    },
-    "./clarifai": {
-      "import": {
-        "types": "./dist/adapters/clarifai.d.mts",
-        "default": "./dist/adapters/clarifai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/clarifai.d.ts",
-        "default": "./dist/adapters/clarifai.js"
-      }
-    },
-    "./llmgateway-providers": {
-      "import": {
-        "types": "./dist/adapters/llmgateway-providers.d.mts",
-        "default": "./dist/adapters/llmgateway-providers.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/llmgateway-providers.d.ts",
-        "default": "./dist/adapters/llmgateway-providers.js"
-      }
-    },
-    "./pioneer": {
-      "import": {
-        "types": "./dist/adapters/pioneer.d.mts",
-        "default": "./dist/adapters/pioneer.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/pioneer.d.ts",
-        "default": "./dist/adapters/pioneer.js"
-      }
-    },
-    "./claudinio": {
-      "import": {
-        "types": "./dist/adapters/claudinio.d.mts",
-        "default": "./dist/adapters/claudinio.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/claudinio.d.ts",
-        "default": "./dist/adapters/claudinio.js"
-      }
-    },
-    "./upstage": {
-      "import": {
-        "types": "./dist/adapters/upstage.d.mts",
-        "default": "./dist/adapters/upstage.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/upstage.d.ts",
-        "default": "./dist/adapters/upstage.js"
-      }
-    },
-    "./logits": {
-      "import": {
-        "types": "./dist/adapters/logits.d.mts",
-        "default": "./dist/adapters/logits.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/logits.d.ts",
-        "default": "./dist/adapters/logits.js"
-      }
-    },
-    "./qvac": {
-      "import": {
-        "types": "./dist/adapters/qvac.d.mts",
-        "default": "./dist/adapters/qvac.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/qvac.d.ts",
-        "default": "./dist/adapters/qvac.js"
+        "types": "./dist/adapters/stackit.d.ts",
+        "default": "./dist/adapters/stackit.js"
       }
     },
     "./hopper": {
@@ -821,24 +211,404 @@
         "default": "./dist/adapters/hopper.js"
       }
     },
-    "./llmgateway": {
+    "./vercel": {
       "import": {
-        "types": "./dist/adapters/llmgateway.d.mts",
-        "default": "./dist/adapters/llmgateway.mjs"
+        "types": "./dist/adapters/vercel.d.mts",
+        "default": "./dist/adapters/vercel.mjs"
       },
       "require": {
-        "types": "./dist/adapters/llmgateway.d.ts",
-        "default": "./dist/adapters/llmgateway.js"
+        "types": "./dist/adapters/vercel.d.ts",
+        "default": "./dist/adapters/vercel.js"
       }
     },
-    "./minimax": {
+    "./primalabs": {
       "import": {
-        "types": "./dist/adapters/minimax.d.mts",
-        "default": "./dist/adapters/minimax.mjs"
+        "types": "./dist/adapters/primalabs.d.mts",
+        "default": "./dist/adapters/primalabs.mjs"
       },
       "require": {
-        "types": "./dist/adapters/minimax.d.ts",
-        "default": "./dist/adapters/minimax.js"
+        "types": "./dist/adapters/primalabs.d.ts",
+        "default": "./dist/adapters/primalabs.js"
+      }
+    },
+    "./melious": {
+      "import": {
+        "types": "./dist/adapters/melious.d.mts",
+        "default": "./dist/adapters/melious.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/melious.d.ts",
+        "default": "./dist/adapters/melious.js"
+      }
+    },
+    "./crossmodel": {
+      "import": {
+        "types": "./dist/adapters/crossmodel.d.mts",
+        "default": "./dist/adapters/crossmodel.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/crossmodel.d.ts",
+        "default": "./dist/adapters/crossmodel.js"
+      }
+    },
+    "./nearai": {
+      "import": {
+        "types": "./dist/adapters/nearai.d.mts",
+        "default": "./dist/adapters/nearai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nearai.d.ts",
+        "default": "./dist/adapters/nearai.js"
+      }
+    },
+    "./nebius": {
+      "import": {
+        "types": "./dist/adapters/nebius.d.mts",
+        "default": "./dist/adapters/nebius.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nebius.d.ts",
+        "default": "./dist/adapters/nebius.js"
+      }
+    },
+    "./regolo-ai": {
+      "import": {
+        "types": "./dist/adapters/regolo-ai.d.mts",
+        "default": "./dist/adapters/regolo-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/regolo-ai.d.ts",
+        "default": "./dist/adapters/regolo-ai.js"
+      }
+    },
+    "./runcrate": {
+      "import": {
+        "types": "./dist/adapters/runcrate.d.mts",
+        "default": "./dist/adapters/runcrate.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/runcrate.d.ts",
+        "default": "./dist/adapters/runcrate.js"
+      }
+    },
+    "./zeldoc": {
+      "import": {
+        "types": "./dist/adapters/zeldoc.d.mts",
+        "default": "./dist/adapters/zeldoc.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zeldoc.d.ts",
+        "default": "./dist/adapters/zeldoc.js"
+      }
+    },
+    "./tinfoil": {
+      "import": {
+        "types": "./dist/adapters/tinfoil.d.mts",
+        "default": "./dist/adapters/tinfoil.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tinfoil.d.ts",
+        "default": "./dist/adapters/tinfoil.js"
+      }
+    },
+    "./verda": {
+      "import": {
+        "types": "./dist/adapters/verda.d.mts",
+        "default": "./dist/adapters/verda.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/verda.d.ts",
+        "default": "./dist/adapters/verda.js"
+      }
+    },
+    "./aixy": {
+      "import": {
+        "types": "./dist/adapters/aixy.d.mts",
+        "default": "./dist/adapters/aixy.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aixy.d.ts",
+        "default": "./dist/adapters/aixy.js"
+      }
+    },
+    "./concentrate": {
+      "import": {
+        "types": "./dist/adapters/concentrate.d.mts",
+        "default": "./dist/adapters/concentrate.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/concentrate.d.ts",
+        "default": "./dist/adapters/concentrate.js"
+      }
+    },
+    "./hubris": {
+      "import": {
+        "types": "./dist/adapters/hubris.d.mts",
+        "default": "./dist/adapters/hubris.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/hubris.d.ts",
+        "default": "./dist/adapters/hubris.js"
+      }
+    },
+    "./rayline": {
+      "import": {
+        "types": "./dist/adapters/rayline.d.mts",
+        "default": "./dist/adapters/rayline.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/rayline.d.ts",
+        "default": "./dist/adapters/rayline.js"
+      }
+    },
+    "./aihubmix": {
+      "import": {
+        "types": "./dist/adapters/aihubmix.d.mts",
+        "default": "./dist/adapters/aihubmix.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aihubmix.d.ts",
+        "default": "./dist/adapters/aihubmix.js"
+      }
+    },
+    "./lucidquery": {
+      "import": {
+        "types": "./dist/adapters/lucidquery.d.mts",
+        "default": "./dist/adapters/lucidquery.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/lucidquery.d.ts",
+        "default": "./dist/adapters/lucidquery.js"
+      }
+    },
+    "./obscurify": {
+      "import": {
+        "types": "./dist/adapters/obscurify.d.mts",
+        "default": "./dist/adapters/obscurify.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/obscurify.d.ts",
+        "default": "./dist/adapters/obscurify.js"
+      }
+    },
+    "./abliteration-ai": {
+      "import": {
+        "types": "./dist/adapters/abliteration-ai.d.mts",
+        "default": "./dist/adapters/abliteration-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/abliteration-ai.d.ts",
+        "default": "./dist/adapters/abliteration-ai.js"
+      }
+    },
+    "./tencent-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/tencent-coding-plan.d.mts",
+        "default": "./dist/adapters/tencent-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tencent-coding-plan.d.ts",
+        "default": "./dist/adapters/tencent-coding-plan.js"
+      }
+    },
+    "./sarvam": {
+      "import": {
+        "types": "./dist/adapters/sarvam.d.mts",
+        "default": "./dist/adapters/sarvam.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sarvam.d.ts",
+        "default": "./dist/adapters/sarvam.js"
+      }
+    },
+    "./opencode": {
+      "import": {
+        "types": "./dist/adapters/opencode.d.mts",
+        "default": "./dist/adapters/opencode.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/opencode.d.ts",
+        "default": "./dist/adapters/opencode.js"
+      }
+    },
+    "./inferx": {
+      "import": {
+        "types": "./dist/adapters/inferx.d.mts",
+        "default": "./dist/adapters/inferx.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/inferx.d.ts",
+        "default": "./dist/adapters/inferx.js"
+      }
+    },
+    "./mixlayer": {
+      "import": {
+        "types": "./dist/adapters/mixlayer.d.mts",
+        "default": "./dist/adapters/mixlayer.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/mixlayer.d.ts",
+        "default": "./dist/adapters/mixlayer.js"
+      }
+    },
+    "./oathbreaker": {
+      "import": {
+        "types": "./dist/adapters/oathbreaker.d.mts",
+        "default": "./dist/adapters/oathbreaker.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/oathbreaker.d.ts",
+        "default": "./dist/adapters/oathbreaker.js"
+      }
+    },
+    "./nano-gpt": {
+      "import": {
+        "types": "./dist/adapters/nano-gpt.d.mts",
+        "default": "./dist/adapters/nano-gpt.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nano-gpt.d.ts",
+        "default": "./dist/adapters/nano-gpt.js"
+      }
+    },
+    "./minimax-cn": {
+      "import": {
+        "types": "./dist/adapters/minimax-cn.d.mts",
+        "default": "./dist/adapters/minimax-cn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/minimax-cn.d.ts",
+        "default": "./dist/adapters/minimax-cn.js"
+      }
+    },
+    "./kimi-code-plan-cn": {
+      "import": {
+        "types": "./dist/adapters/kimi-code-plan-cn.d.mts",
+        "default": "./dist/adapters/kimi-code-plan-cn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kimi-code-plan-cn.d.ts",
+        "default": "./dist/adapters/kimi-code-plan-cn.js"
+      }
+    },
+    "./humain": {
+      "import": {
+        "types": "./dist/adapters/humain.d.mts",
+        "default": "./dist/adapters/humain.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/humain.d.ts",
+        "default": "./dist/adapters/humain.js"
+      }
+    },
+    "./amazon-bedrock": {
+      "import": {
+        "types": "./dist/adapters/amazon-bedrock.d.mts",
+        "default": "./dist/adapters/amazon-bedrock.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/amazon-bedrock.d.ts",
+        "default": "./dist/adapters/amazon-bedrock.js"
+      }
+    },
+    "./baseten": {
+      "import": {
+        "types": "./dist/adapters/baseten.d.mts",
+        "default": "./dist/adapters/baseten.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/baseten.d.ts",
+        "default": "./dist/adapters/baseten.js"
+      }
+    },
+    "./qihang-ai": {
+      "import": {
+        "types": "./dist/adapters/qihang-ai.d.mts",
+        "default": "./dist/adapters/qihang-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/qihang-ai.d.ts",
+        "default": "./dist/adapters/qihang-ai.js"
+      }
+    },
+    "./isoquant": {
+      "import": {
+        "types": "./dist/adapters/isoquant.d.mts",
+        "default": "./dist/adapters/isoquant.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/isoquant.d.ts",
+        "default": "./dist/adapters/isoquant.js"
+      }
+    },
+    "./wandb": {
+      "import": {
+        "types": "./dist/adapters/wandb.d.mts",
+        "default": "./dist/adapters/wandb.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/wandb.d.ts",
+        "default": "./dist/adapters/wandb.js"
+      }
+    },
+    "./zenmux": {
+      "import": {
+        "types": "./dist/adapters/zenmux.d.mts",
+        "default": "./dist/adapters/zenmux.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zenmux.d.ts",
+        "default": "./dist/adapters/zenmux.js"
+      }
+    },
+    "./lmstudio": {
+      "import": {
+        "types": "./dist/adapters/lmstudio.d.mts",
+        "default": "./dist/adapters/lmstudio.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/lmstudio.d.ts",
+        "default": "./dist/adapters/lmstudio.js"
+      }
+    },
+    "./hetzner": {
+      "import": {
+        "types": "./dist/adapters/hetzner.d.mts",
+        "default": "./dist/adapters/hetzner.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/hetzner.d.ts",
+        "default": "./dist/adapters/hetzner.js"
+      }
+    },
+    "./stepfun-ai": {
+      "import": {
+        "types": "./dist/adapters/stepfun-ai.d.mts",
+        "default": "./dist/adapters/stepfun-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/stepfun-ai.d.ts",
+        "default": "./dist/adapters/stepfun-ai.js"
+      }
+    },
+    "./kosmik": {
+      "import": {
+        "types": "./dist/adapters/kosmik.d.mts",
+        "default": "./dist/adapters/kosmik.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kosmik.d.ts",
+        "default": "./dist/adapters/kosmik.js"
+      }
+    },
+    "./alibaba-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/alibaba-coding-plan.d.mts",
+        "default": "./dist/adapters/alibaba-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/alibaba-coding-plan.d.ts",
+        "default": "./dist/adapters/alibaba-coding-plan.js"
       }
     },
     "./proxystacks": {
@@ -851,24 +621,34 @@
         "default": "./dist/adapters/proxystacks.js"
       }
     },
-    "./vivgrid": {
+    "./pioneer": {
       "import": {
-        "types": "./dist/adapters/vivgrid.d.mts",
-        "default": "./dist/adapters/vivgrid.mjs"
+        "types": "./dist/adapters/pioneer.d.mts",
+        "default": "./dist/adapters/pioneer.mjs"
       },
       "require": {
-        "types": "./dist/adapters/vivgrid.d.ts",
-        "default": "./dist/adapters/vivgrid.js"
+        "types": "./dist/adapters/pioneer.d.ts",
+        "default": "./dist/adapters/pioneer.js"
       }
     },
-    "./alibaba-coding-plan-cn": {
+    "./scnet-token-plan": {
       "import": {
-        "types": "./dist/adapters/alibaba-coding-plan-cn.d.mts",
-        "default": "./dist/adapters/alibaba-coding-plan-cn.mjs"
+        "types": "./dist/adapters/scnet-token-plan.d.mts",
+        "default": "./dist/adapters/scnet-token-plan.mjs"
       },
       "require": {
-        "types": "./dist/adapters/alibaba-coding-plan-cn.d.ts",
-        "default": "./dist/adapters/alibaba-coding-plan-cn.js"
+        "types": "./dist/adapters/scnet-token-plan.d.ts",
+        "default": "./dist/adapters/scnet-token-plan.js"
+      }
+    },
+    "./fortytwo": {
+      "import": {
+        "types": "./dist/adapters/fortytwo.d.mts",
+        "default": "./dist/adapters/fortytwo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/fortytwo.d.ts",
+        "default": "./dist/adapters/fortytwo.js"
       }
     },
     "./longcat": {
@@ -881,6 +661,1376 @@
         "default": "./dist/adapters/longcat.js"
       }
     },
+    "./inference": {
+      "import": {
+        "types": "./dist/adapters/inference.d.mts",
+        "default": "./dist/adapters/inference.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/inference.d.ts",
+        "default": "./dist/adapters/inference.js"
+      }
+    },
+    "./amd": {
+      "import": {
+        "types": "./dist/adapters/amd.d.mts",
+        "default": "./dist/adapters/amd.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/amd.d.ts",
+        "default": "./dist/adapters/amd.js"
+      }
+    },
+    "./mallard": {
+      "import": {
+        "types": "./dist/adapters/mallard.d.mts",
+        "default": "./dist/adapters/mallard.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/mallard.d.ts",
+        "default": "./dist/adapters/mallard.js"
+      }
+    },
+    "./aipg": {
+      "import": {
+        "types": "./dist/adapters/aipg.d.mts",
+        "default": "./dist/adapters/aipg.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aipg.d.ts",
+        "default": "./dist/adapters/aipg.js"
+      }
+    },
+    "./morph": {
+      "import": {
+        "types": "./dist/adapters/morph.d.mts",
+        "default": "./dist/adapters/morph.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/morph.d.ts",
+        "default": "./dist/adapters/morph.js"
+      }
+    },
+    "./korouter": {
+      "import": {
+        "types": "./dist/adapters/korouter.d.mts",
+        "default": "./dist/adapters/korouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/korouter.d.ts",
+        "default": "./dist/adapters/korouter.js"
+      }
+    },
+    "./alibaba": {
+      "import": {
+        "types": "./dist/adapters/alibaba.d.mts",
+        "default": "./dist/adapters/alibaba.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/alibaba.d.ts",
+        "default": "./dist/adapters/alibaba.js"
+      }
+    },
+    "./therouter": {
+      "import": {
+        "types": "./dist/adapters/therouter.d.mts",
+        "default": "./dist/adapters/therouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/therouter.d.ts",
+        "default": "./dist/adapters/therouter.js"
+      }
+    },
+    "./inferall": {
+      "import": {
+        "types": "./dist/adapters/inferall.d.mts",
+        "default": "./dist/adapters/inferall.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/inferall.d.ts",
+        "default": "./dist/adapters/inferall.js"
+      }
+    },
+    "./hyper": {
+      "import": {
+        "types": "./dist/adapters/hyper.d.mts",
+        "default": "./dist/adapters/hyper.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/hyper.d.ts",
+        "default": "./dist/adapters/hyper.js"
+      }
+    },
+    "./vivgrid": {
+      "import": {
+        "types": "./dist/adapters/vivgrid.d.mts",
+        "default": "./dist/adapters/vivgrid.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/vivgrid.d.ts",
+        "default": "./dist/adapters/vivgrid.js"
+      }
+    },
+    "./fireworks-ai": {
+      "import": {
+        "types": "./dist/adapters/fireworks-ai.d.mts",
+        "default": "./dist/adapters/fireworks-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/fireworks-ai.d.ts",
+        "default": "./dist/adapters/fireworks-ai.js"
+      }
+    },
+    "./runinfra": {
+      "import": {
+        "types": "./dist/adapters/runinfra.d.mts",
+        "default": "./dist/adapters/runinfra.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/runinfra.d.ts",
+        "default": "./dist/adapters/runinfra.js"
+      }
+    },
+    "./synthetic": {
+      "import": {
+        "types": "./dist/adapters/synthetic.d.mts",
+        "default": "./dist/adapters/synthetic.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/synthetic.d.ts",
+        "default": "./dist/adapters/synthetic.js"
+      }
+    },
+    "./groq": {
+      "import": {
+        "types": "./dist/adapters/groq.d.mts",
+        "default": "./dist/adapters/groq.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/groq.d.ts",
+        "default": "./dist/adapters/groq.js"
+      }
+    },
+    "./nvidia": {
+      "import": {
+        "types": "./dist/adapters/nvidia.d.mts",
+        "default": "./dist/adapters/nvidia.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nvidia.d.ts",
+        "default": "./dist/adapters/nvidia.js"
+      }
+    },
+    "./arcee": {
+      "import": {
+        "types": "./dist/adapters/arcee.d.mts",
+        "default": "./dist/adapters/arcee.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/arcee.d.ts",
+        "default": "./dist/adapters/arcee.js"
+      }
+    },
+    "./inco": {
+      "import": {
+        "types": "./dist/adapters/inco.d.mts",
+        "default": "./dist/adapters/inco.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/inco.d.ts",
+        "default": "./dist/adapters/inco.js"
+      }
+    },
+    "./pendra": {
+      "import": {
+        "types": "./dist/adapters/pendra.d.mts",
+        "default": "./dist/adapters/pendra.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/pendra.d.ts",
+        "default": "./dist/adapters/pendra.js"
+      }
+    },
+    "./bothub": {
+      "import": {
+        "types": "./dist/adapters/bothub.d.mts",
+        "default": "./dist/adapters/bothub.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/bothub.d.ts",
+        "default": "./dist/adapters/bothub.js"
+      }
+    },
+    "./teamorouter": {
+      "import": {
+        "types": "./dist/adapters/teamorouter.d.mts",
+        "default": "./dist/adapters/teamorouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/teamorouter.d.ts",
+        "default": "./dist/adapters/teamorouter.js"
+      }
+    },
+    "./modular": {
+      "import": {
+        "types": "./dist/adapters/modular.d.mts",
+        "default": "./dist/adapters/modular.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/modular.d.ts",
+        "default": "./dist/adapters/modular.js"
+      }
+    },
+    "./entrim": {
+      "import": {
+        "types": "./dist/adapters/entrim.d.mts",
+        "default": "./dist/adapters/entrim.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/entrim.d.ts",
+        "default": "./dist/adapters/entrim.js"
+      }
+    },
+    "./synthorai": {
+      "import": {
+        "types": "./dist/adapters/synthorai.d.mts",
+        "default": "./dist/adapters/synthorai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/synthorai.d.ts",
+        "default": "./dist/adapters/synthorai.js"
+      }
+    },
+    "./watsonx": {
+      "import": {
+        "types": "./dist/adapters/watsonx.d.mts",
+        "default": "./dist/adapters/watsonx.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/watsonx.d.ts",
+        "default": "./dist/adapters/watsonx.js"
+      }
+    },
+    "./tencent-token-plan": {
+      "import": {
+        "types": "./dist/adapters/tencent-token-plan.d.mts",
+        "default": "./dist/adapters/tencent-token-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tencent-token-plan.d.ts",
+        "default": "./dist/adapters/tencent-token-plan.js"
+      }
+    },
+    "./uplinkswitch": {
+      "import": {
+        "types": "./dist/adapters/uplinkswitch.d.mts",
+        "default": "./dist/adapters/uplinkswitch.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/uplinkswitch.d.ts",
+        "default": "./dist/adapters/uplinkswitch.js"
+      }
+    },
+    "./umans-ai-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/umans-ai-coding-plan.d.mts",
+        "default": "./dist/adapters/umans-ai-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/umans-ai-coding-plan.d.ts",
+        "default": "./dist/adapters/umans-ai-coding-plan.js"
+      }
+    },
+    "./vancine": {
+      "import": {
+        "types": "./dist/adapters/vancine.d.mts",
+        "default": "./dist/adapters/vancine.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/vancine.d.ts",
+        "default": "./dist/adapters/vancine.js"
+      }
+    },
+    "./google-vertex-anthropic": {
+      "import": {
+        "types": "./dist/adapters/google-vertex-anthropic.d.mts",
+        "default": "./dist/adapters/google-vertex-anthropic.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/google-vertex-anthropic.d.ts",
+        "default": "./dist/adapters/google-vertex-anthropic.js"
+      }
+    },
+    "./zhipuai": {
+      "import": {
+        "types": "./dist/adapters/zhipuai.d.mts",
+        "default": "./dist/adapters/zhipuai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zhipuai.d.ts",
+        "default": "./dist/adapters/zhipuai.js"
+      }
+    },
+    "./xiaomi-token-plan-ams": {
+      "import": {
+        "types": "./dist/adapters/xiaomi-token-plan-ams.d.mts",
+        "default": "./dist/adapters/xiaomi-token-plan-ams.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/xiaomi-token-plan-ams.d.ts",
+        "default": "./dist/adapters/xiaomi-token-plan-ams.js"
+      }
+    },
+    "./munito": {
+      "import": {
+        "types": "./dist/adapters/munito.d.mts",
+        "default": "./dist/adapters/munito.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/munito.d.ts",
+        "default": "./dist/adapters/munito.js"
+      }
+    },
+    "./jzstoken": {
+      "import": {
+        "types": "./dist/adapters/jzstoken.d.mts",
+        "default": "./dist/adapters/jzstoken.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/jzstoken.d.ts",
+        "default": "./dist/adapters/jzstoken.js"
+      }
+    },
+    "./freemodel": {
+      "import": {
+        "types": "./dist/adapters/freemodel.d.mts",
+        "default": "./dist/adapters/freemodel.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/freemodel.d.ts",
+        "default": "./dist/adapters/freemodel.js"
+      }
+    },
+    "./ai-router": {
+      "import": {
+        "types": "./dist/adapters/ai-router.d.mts",
+        "default": "./dist/adapters/ai-router.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ai-router.d.ts",
+        "default": "./dist/adapters/ai-router.js"
+      }
+    },
+    "./pareto": {
+      "import": {
+        "types": "./dist/adapters/pareto.d.mts",
+        "default": "./dist/adapters/pareto.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/pareto.d.ts",
+        "default": "./dist/adapters/pareto.js"
+      }
+    },
+    "./fastrouter": {
+      "import": {
+        "types": "./dist/adapters/fastrouter.d.mts",
+        "default": "./dist/adapters/fastrouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/fastrouter.d.ts",
+        "default": "./dist/adapters/fastrouter.js"
+      }
+    },
+    "./anonrouter": {
+      "import": {
+        "types": "./dist/adapters/anonrouter.d.mts",
+        "default": "./dist/adapters/anonrouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/anonrouter.d.ts",
+        "default": "./dist/adapters/anonrouter.js"
+      }
+    },
+    "./venice": {
+      "import": {
+        "types": "./dist/adapters/venice.d.mts",
+        "default": "./dist/adapters/venice.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/venice.d.ts",
+        "default": "./dist/adapters/venice.js"
+      }
+    },
+    "./tokenwatt": {
+      "import": {
+        "types": "./dist/adapters/tokenwatt.d.mts",
+        "default": "./dist/adapters/tokenwatt.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tokenwatt.d.ts",
+        "default": "./dist/adapters/tokenwatt.js"
+      }
+    },
+    "./llmgateway": {
+      "import": {
+        "types": "./dist/adapters/llmgateway.d.mts",
+        "default": "./dist/adapters/llmgateway.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/llmgateway.d.ts",
+        "default": "./dist/adapters/llmgateway.js"
+      }
+    },
+    "./google": {
+      "import": {
+        "types": "./dist/adapters/google.d.mts",
+        "default": "./dist/adapters/google.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/google.d.ts",
+        "default": "./dist/adapters/google.js"
+      }
+    },
+    "./zai": {
+      "import": {
+        "types": "./dist/adapters/zai.d.mts",
+        "default": "./dist/adapters/zai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zai.d.ts",
+        "default": "./dist/adapters/zai.js"
+      }
+    },
+    "./abliteratedllm": {
+      "import": {
+        "types": "./dist/adapters/abliteratedllm.d.mts",
+        "default": "./dist/adapters/abliteratedllm.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/abliteratedllm.d.ts",
+        "default": "./dist/adapters/abliteratedllm.js"
+      }
+    },
+    "./phala": {
+      "import": {
+        "types": "./dist/adapters/phala.d.mts",
+        "default": "./dist/adapters/phala.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/phala.d.ts",
+        "default": "./dist/adapters/phala.js"
+      }
+    },
+    "./nokeep": {
+      "import": {
+        "types": "./dist/adapters/nokeep.d.mts",
+        "default": "./dist/adapters/nokeep.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nokeep.d.ts",
+        "default": "./dist/adapters/nokeep.js"
+      }
+    },
+    "./azure": {
+      "import": {
+        "types": "./dist/adapters/azure.d.mts",
+        "default": "./dist/adapters/azure.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/azure.d.ts",
+        "default": "./dist/adapters/azure.js"
+      }
+    },
+    "./google-vertex": {
+      "import": {
+        "types": "./dist/adapters/google-vertex.d.mts",
+        "default": "./dist/adapters/google-vertex.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/google-vertex.d.ts",
+        "default": "./dist/adapters/google-vertex.js"
+      }
+    },
+    "./unrestricted": {
+      "import": {
+        "types": "./dist/adapters/unrestricted.d.mts",
+        "default": "./dist/adapters/unrestricted.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/unrestricted.d.ts",
+        "default": "./dist/adapters/unrestricted.js"
+      }
+    },
+    "./orcarouter": {
+      "import": {
+        "types": "./dist/adapters/orcarouter.d.mts",
+        "default": "./dist/adapters/orcarouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/orcarouter.d.ts",
+        "default": "./dist/adapters/orcarouter.js"
+      }
+    },
+    "./uncensuredai": {
+      "import": {
+        "types": "./dist/adapters/uncensuredai.d.mts",
+        "default": "./dist/adapters/uncensuredai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/uncensuredai.d.ts",
+        "default": "./dist/adapters/uncensuredai.js"
+      }
+    },
+    "./augure": {
+      "import": {
+        "types": "./dist/adapters/augure.d.mts",
+        "default": "./dist/adapters/augure.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/augure.d.ts",
+        "default": "./dist/adapters/augure.js"
+      }
+    },
+    "./wafer.ai": {
+      "import": {
+        "types": "./dist/adapters/wafer.ai.d.mts",
+        "default": "./dist/adapters/wafer.ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/wafer.ai.d.ts",
+        "default": "./dist/adapters/wafer.ai.js"
+      }
+    },
+    "./above": {
+      "import": {
+        "types": "./dist/adapters/above.d.mts",
+        "default": "./dist/adapters/above.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/above.d.ts",
+        "default": "./dist/adapters/above.js"
+      }
+    },
+    "./oci": {
+      "import": {
+        "types": "./dist/adapters/oci.d.mts",
+        "default": "./dist/adapters/oci.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/oci.d.ts",
+        "default": "./dist/adapters/oci.js"
+      }
+    },
+    "./lynkr": {
+      "import": {
+        "types": "./dist/adapters/lynkr.d.mts",
+        "default": "./dist/adapters/lynkr.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/lynkr.d.ts",
+        "default": "./dist/adapters/lynkr.js"
+      }
+    },
+    "./moneo": {
+      "import": {
+        "types": "./dist/adapters/moneo.d.mts",
+        "default": "./dist/adapters/moneo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/moneo.d.ts",
+        "default": "./dist/adapters/moneo.js"
+      }
+    },
+    "./cloudcode": {
+      "import": {
+        "types": "./dist/adapters/cloudcode.d.mts",
+        "default": "./dist/adapters/cloudcode.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cloudcode.d.ts",
+        "default": "./dist/adapters/cloudcode.js"
+      }
+    },
+    "./ebcloud": {
+      "import": {
+        "types": "./dist/adapters/ebcloud.d.mts",
+        "default": "./dist/adapters/ebcloud.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ebcloud.d.ts",
+        "default": "./dist/adapters/ebcloud.js"
+      }
+    },
+    "./doubleword": {
+      "import": {
+        "types": "./dist/adapters/doubleword.d.mts",
+        "default": "./dist/adapters/doubleword.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/doubleword.d.ts",
+        "default": "./dist/adapters/doubleword.js"
+      }
+    },
+    "./cohere": {
+      "import": {
+        "types": "./dist/adapters/cohere.d.mts",
+        "default": "./dist/adapters/cohere.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cohere.d.ts",
+        "default": "./dist/adapters/cohere.js"
+      }
+    },
+    "./qiniu-ai": {
+      "import": {
+        "types": "./dist/adapters/qiniu-ai.d.mts",
+        "default": "./dist/adapters/qiniu-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/qiniu-ai.d.ts",
+        "default": "./dist/adapters/qiniu-ai.js"
+      }
+    },
+    "./qvac": {
+      "import": {
+        "types": "./dist/adapters/qvac.d.mts",
+        "default": "./dist/adapters/qvac.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/qvac.d.ts",
+        "default": "./dist/adapters/qvac.js"
+      }
+    },
+    "./github-copilot": {
+      "import": {
+        "types": "./dist/adapters/github-copilot.d.mts",
+        "default": "./dist/adapters/github-copilot.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/github-copilot.d.ts",
+        "default": "./dist/adapters/github-copilot.js"
+      }
+    },
+    "./daoxe": {
+      "import": {
+        "types": "./dist/adapters/daoxe.d.mts",
+        "default": "./dist/adapters/daoxe.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/daoxe.d.ts",
+        "default": "./dist/adapters/daoxe.js"
+      }
+    },
+    "./teapot-router": {
+      "import": {
+        "types": "./dist/adapters/teapot-router.d.mts",
+        "default": "./dist/adapters/teapot-router.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/teapot-router.d.ts",
+        "default": "./dist/adapters/teapot-router.js"
+      }
+    },
+    "./routing-run": {
+      "import": {
+        "types": "./dist/adapters/routing-run.d.mts",
+        "default": "./dist/adapters/routing-run.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/routing-run.d.ts",
+        "default": "./dist/adapters/routing-run.js"
+      }
+    },
+    "./cloudflare-ai-gateway": {
+      "import": {
+        "types": "./dist/adapters/cloudflare-ai-gateway.d.mts",
+        "default": "./dist/adapters/cloudflare-ai-gateway.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cloudflare-ai-gateway.d.ts",
+        "default": "./dist/adapters/cloudflare-ai-gateway.js"
+      }
+    },
+    "./cedarllm": {
+      "import": {
+        "types": "./dist/adapters/cedarllm.d.mts",
+        "default": "./dist/adapters/cedarllm.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cedarllm.d.ts",
+        "default": "./dist/adapters/cedarllm.js"
+      }
+    },
+    "./siliconflow-cn": {
+      "import": {
+        "types": "./dist/adapters/siliconflow-cn.d.mts",
+        "default": "./dist/adapters/siliconflow-cn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/siliconflow-cn.d.ts",
+        "default": "./dist/adapters/siliconflow-cn.js"
+      }
+    },
+    "./modelscope": {
+      "import": {
+        "types": "./dist/adapters/modelscope.d.mts",
+        "default": "./dist/adapters/modelscope.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/modelscope.d.ts",
+        "default": "./dist/adapters/modelscope.js"
+      }
+    },
+    "./klokintegration": {
+      "import": {
+        "types": "./dist/adapters/klokintegration.d.mts",
+        "default": "./dist/adapters/klokintegration.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/klokintegration.d.ts",
+        "default": "./dist/adapters/klokintegration.js"
+      }
+    },
+    "./lowrouter": {
+      "import": {
+        "types": "./dist/adapters/lowrouter.d.mts",
+        "default": "./dist/adapters/lowrouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/lowrouter.d.ts",
+        "default": "./dist/adapters/lowrouter.js"
+      }
+    },
+    "./bumo": {
+      "import": {
+        "types": "./dist/adapters/bumo.d.mts",
+        "default": "./dist/adapters/bumo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/bumo.d.ts",
+        "default": "./dist/adapters/bumo.js"
+      }
+    },
+    "./opencode-go": {
+      "import": {
+        "types": "./dist/adapters/opencode-go.d.mts",
+        "default": "./dist/adapters/opencode-go.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/opencode-go.d.ts",
+        "default": "./dist/adapters/opencode-go.js"
+      }
+    },
+    "./minimax-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/minimax-coding-plan.d.mts",
+        "default": "./dist/adapters/minimax-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/minimax-coding-plan.d.ts",
+        "default": "./dist/adapters/minimax-coding-plan.js"
+      }
+    },
+    "./sambanova": {
+      "import": {
+        "types": "./dist/adapters/sambanova.d.mts",
+        "default": "./dist/adapters/sambanova.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sambanova.d.ts",
+        "default": "./dist/adapters/sambanova.js"
+      }
+    },
+    "./gisoo": {
+      "import": {
+        "types": "./dist/adapters/gisoo.d.mts",
+        "default": "./dist/adapters/gisoo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/gisoo.d.ts",
+        "default": "./dist/adapters/gisoo.js"
+      }
+    },
+    "./volcengine-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/volcengine-coding-plan.d.mts",
+        "default": "./dist/adapters/volcengine-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/volcengine-coding-plan.d.ts",
+        "default": "./dist/adapters/volcengine-coding-plan.js"
+      }
+    },
+    "./bailing": {
+      "import": {
+        "types": "./dist/adapters/bailing.d.mts",
+        "default": "./dist/adapters/bailing.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/bailing.d.ts",
+        "default": "./dist/adapters/bailing.js"
+      }
+    },
+    "./sensenova": {
+      "import": {
+        "types": "./dist/adapters/sensenova.d.mts",
+        "default": "./dist/adapters/sensenova.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sensenova.d.ts",
+        "default": "./dist/adapters/sensenova.js"
+      }
+    },
+    "./sokkan": {
+      "import": {
+        "types": "./dist/adapters/sokkan.d.mts",
+        "default": "./dist/adapters/sokkan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sokkan.d.ts",
+        "default": "./dist/adapters/sokkan.js"
+      }
+    },
+    "./unbiased": {
+      "import": {
+        "types": "./dist/adapters/unbiased.d.mts",
+        "default": "./dist/adapters/unbiased.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/unbiased.d.ts",
+        "default": "./dist/adapters/unbiased.js"
+      }
+    },
+    "./friendli": {
+      "import": {
+        "types": "./dist/adapters/friendli.d.mts",
+        "default": "./dist/adapters/friendli.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/friendli.d.ts",
+        "default": "./dist/adapters/friendli.js"
+      }
+    },
+    "./abacus": {
+      "import": {
+        "types": "./dist/adapters/abacus.d.mts",
+        "default": "./dist/adapters/abacus.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/abacus.d.ts",
+        "default": "./dist/adapters/abacus.js"
+      }
+    },
+    "./greenpt": {
+      "import": {
+        "types": "./dist/adapters/greenpt.d.mts",
+        "default": "./dist/adapters/greenpt.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/greenpt.d.ts",
+        "default": "./dist/adapters/greenpt.js"
+      }
+    },
+    "./helicone": {
+      "import": {
+        "types": "./dist/adapters/helicone.d.mts",
+        "default": "./dist/adapters/helicone.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/helicone.d.ts",
+        "default": "./dist/adapters/helicone.js"
+      }
+    },
+    "./alibaba-token-plan-cn": {
+      "import": {
+        "types": "./dist/adapters/alibaba-token-plan-cn.d.mts",
+        "default": "./dist/adapters/alibaba-token-plan-cn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/alibaba-token-plan-cn.d.ts",
+        "default": "./dist/adapters/alibaba-token-plan-cn.js"
+      }
+    },
+    "./neosmith": {
+      "import": {
+        "types": "./dist/adapters/neosmith.d.mts",
+        "default": "./dist/adapters/neosmith.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/neosmith.d.ts",
+        "default": "./dist/adapters/neosmith.js"
+      }
+    },
+    "./llmtr": {
+      "import": {
+        "types": "./dist/adapters/llmtr.d.mts",
+        "default": "./dist/adapters/llmtr.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/llmtr.d.ts",
+        "default": "./dist/adapters/llmtr.js"
+      }
+    },
+    "./ainetcafe": {
+      "import": {
+        "types": "./dist/adapters/ainetcafe.d.mts",
+        "default": "./dist/adapters/ainetcafe.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ainetcafe.d.ts",
+        "default": "./dist/adapters/ainetcafe.js"
+      }
+    },
+    "./coralbricks": {
+      "import": {
+        "types": "./dist/adapters/coralbricks.d.mts",
+        "default": "./dist/adapters/coralbricks.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/coralbricks.d.ts",
+        "default": "./dist/adapters/coralbricks.js"
+      }
+    },
+    "./inferenceapis": {
+      "import": {
+        "types": "./dist/adapters/inferenceapis.d.mts",
+        "default": "./dist/adapters/inferenceapis.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/inferenceapis.d.ts",
+        "default": "./dist/adapters/inferenceapis.js"
+      }
+    },
+    "./commandcode": {
+      "import": {
+        "types": "./dist/adapters/commandcode.d.mts",
+        "default": "./dist/adapters/commandcode.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/commandcode.d.ts",
+        "default": "./dist/adapters/commandcode.js"
+      }
+    },
+    "./sparrowcodes": {
+      "import": {
+        "types": "./dist/adapters/sparrowcodes.d.mts",
+        "default": "./dist/adapters/sparrowcodes.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sparrowcodes.d.ts",
+        "default": "./dist/adapters/sparrowcodes.js"
+      }
+    },
+    "./wallaby": {
+      "import": {
+        "types": "./dist/adapters/wallaby.d.mts",
+        "default": "./dist/adapters/wallaby.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/wallaby.d.ts",
+        "default": "./dist/adapters/wallaby.js"
+      }
+    },
+    "./xxapi": {
+      "import": {
+        "types": "./dist/adapters/xxapi.d.mts",
+        "default": "./dist/adapters/xxapi.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/xxapi.d.ts",
+        "default": "./dist/adapters/xxapi.js"
+      }
+    },
+    "./aiand": {
+      "import": {
+        "types": "./dist/adapters/aiand.d.mts",
+        "default": "./dist/adapters/aiand.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aiand.d.ts",
+        "default": "./dist/adapters/aiand.js"
+      }
+    },
+    "./zai-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/zai-coding-plan.d.mts",
+        "default": "./dist/adapters/zai-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zai-coding-plan.d.ts",
+        "default": "./dist/adapters/zai-coding-plan.js"
+      }
+    },
+    "./graphn": {
+      "import": {
+        "types": "./dist/adapters/graphn.d.mts",
+        "default": "./dist/adapters/graphn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/graphn.d.ts",
+        "default": "./dist/adapters/graphn.js"
+      }
+    },
+    "./nan": {
+      "import": {
+        "types": "./dist/adapters/nan.d.mts",
+        "default": "./dist/adapters/nan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nan.d.ts",
+        "default": "./dist/adapters/nan.js"
+      }
+    },
+    "./infer": {
+      "import": {
+        "types": "./dist/adapters/infer.d.mts",
+        "default": "./dist/adapters/infer.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/infer.d.ts",
+        "default": "./dist/adapters/infer.js"
+      }
+    },
+    "./unorouter": {
+      "import": {
+        "types": "./dist/adapters/unorouter.d.mts",
+        "default": "./dist/adapters/unorouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/unorouter.d.ts",
+        "default": "./dist/adapters/unorouter.js"
+      }
+    },
+    "./joingonka": {
+      "import": {
+        "types": "./dist/adapters/joingonka.d.mts",
+        "default": "./dist/adapters/joingonka.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/joingonka.d.ts",
+        "default": "./dist/adapters/joingonka.js"
+      }
+    },
+    "./cheapllm": {
+      "import": {
+        "types": "./dist/adapters/cheapllm.d.mts",
+        "default": "./dist/adapters/cheapllm.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cheapllm.d.ts",
+        "default": "./dist/adapters/cheapllm.js"
+      }
+    },
+    "./autarcho": {
+      "import": {
+        "types": "./dist/adapters/autarcho.d.mts",
+        "default": "./dist/adapters/autarcho.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/autarcho.d.ts",
+        "default": "./dist/adapters/autarcho.js"
+      }
+    },
+    "./umans-ai": {
+      "import": {
+        "types": "./dist/adapters/umans-ai.d.mts",
+        "default": "./dist/adapters/umans-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/umans-ai.d.ts",
+        "default": "./dist/adapters/umans-ai.js"
+      }
+    },
+    "./cheapest-token": {
+      "import": {
+        "types": "./dist/adapters/cheapest-token.d.mts",
+        "default": "./dist/adapters/cheapest-token.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cheapest-token.d.ts",
+        "default": "./dist/adapters/cheapest-token.js"
+      }
+    },
+    "./poolside": {
+      "import": {
+        "types": "./dist/adapters/poolside.d.mts",
+        "default": "./dist/adapters/poolside.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/poolside.d.ts",
+        "default": "./dist/adapters/poolside.js"
+      }
+    },
+    "./ollama-cloud": {
+      "import": {
+        "types": "./dist/adapters/ollama-cloud.d.mts",
+        "default": "./dist/adapters/ollama-cloud.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ollama-cloud.d.ts",
+        "default": "./dist/adapters/ollama-cloud.js"
+      }
+    },
+    "./infomaniak": {
+      "import": {
+        "types": "./dist/adapters/infomaniak.d.mts",
+        "default": "./dist/adapters/infomaniak.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/infomaniak.d.ts",
+        "default": "./dist/adapters/infomaniak.js"
+      }
+    },
+    "./cheapaimodel": {
+      "import": {
+        "types": "./dist/adapters/cheapaimodel.d.mts",
+        "default": "./dist/adapters/cheapaimodel.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cheapaimodel.d.ts",
+        "default": "./dist/adapters/cheapaimodel.js"
+      }
+    },
+    "./kenari": {
+      "import": {
+        "types": "./dist/adapters/kenari.d.mts",
+        "default": "./dist/adapters/kenari.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kenari.d.ts",
+        "default": "./dist/adapters/kenari.js"
+      }
+    },
+    "./drun": {
+      "import": {
+        "types": "./dist/adapters/drun.d.mts",
+        "default": "./dist/adapters/drun.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/drun.d.ts",
+        "default": "./dist/adapters/drun.js"
+      }
+    },
+    "./cloudflare-workers-ai": {
+      "import": {
+        "types": "./dist/adapters/cloudflare-workers-ai.d.mts",
+        "default": "./dist/adapters/cloudflare-workers-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cloudflare-workers-ai.d.ts",
+        "default": "./dist/adapters/cloudflare-workers-ai.js"
+      }
+    },
+    "./tokenrouter": {
+      "import": {
+        "types": "./dist/adapters/tokenrouter.d.mts",
+        "default": "./dist/adapters/tokenrouter.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tokenrouter.d.ts",
+        "default": "./dist/adapters/tokenrouter.js"
+      }
+    },
+    "./ezkielyna": {
+      "import": {
+        "types": "./dist/adapters/ezkielyna.d.mts",
+        "default": "./dist/adapters/ezkielyna.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ezkielyna.d.ts",
+        "default": "./dist/adapters/ezkielyna.js"
+      }
+    },
+    "./boundless": {
+      "import": {
+        "types": "./dist/adapters/boundless.d.mts",
+        "default": "./dist/adapters/boundless.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/boundless.d.ts",
+        "default": "./dist/adapters/boundless.js"
+      }
+    },
+    "./superbot-gg": {
+      "import": {
+        "types": "./dist/adapters/superbot-gg.d.mts",
+        "default": "./dist/adapters/superbot-gg.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/superbot-gg.d.ts",
+        "default": "./dist/adapters/superbot-gg.js"
+      }
+    },
+    "./huggingface": {
+      "import": {
+        "types": "./dist/adapters/huggingface.d.mts",
+        "default": "./dist/adapters/huggingface.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/huggingface.d.ts",
+        "default": "./dist/adapters/huggingface.js"
+      }
+    },
+    "./jiekou": {
+      "import": {
+        "types": "./dist/adapters/jiekou.d.mts",
+        "default": "./dist/adapters/jiekou.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/jiekou.d.ts",
+        "default": "./dist/adapters/jiekou.js"
+      }
+    },
+    "./keln": {
+      "import": {
+        "types": "./dist/adapters/keln.d.mts",
+        "default": "./dist/adapters/keln.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/keln.d.ts",
+        "default": "./dist/adapters/keln.js"
+      }
+    },
+    "./kitani": {
+      "import": {
+        "types": "./dist/adapters/kitani.d.mts",
+        "default": "./dist/adapters/kitani.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kitani.d.ts",
+        "default": "./dist/adapters/kitani.js"
+      }
+    },
+    "./iteracompute": {
+      "import": {
+        "types": "./dist/adapters/iteracompute.d.mts",
+        "default": "./dist/adapters/iteracompute.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/iteracompute.d.ts",
+        "default": "./dist/adapters/iteracompute.js"
+      }
+    },
+    "./novita-ai": {
+      "import": {
+        "types": "./dist/adapters/novita-ai.d.mts",
+        "default": "./dist/adapters/novita-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/novita-ai.d.ts",
+        "default": "./dist/adapters/novita-ai.js"
+      }
+    },
+    "./thinkingmachines": {
+      "import": {
+        "types": "./dist/adapters/thinkingmachines.d.mts",
+        "default": "./dist/adapters/thinkingmachines.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/thinkingmachines.d.ts",
+        "default": "./dist/adapters/thinkingmachines.js"
+      }
+    },
+    "./dinference": {
+      "import": {
+        "types": "./dist/adapters/dinference.d.mts",
+        "default": "./dist/adapters/dinference.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/dinference.d.ts",
+        "default": "./dist/adapters/dinference.js"
+      }
+    },
+    "./klavo": {
+      "import": {
+        "types": "./dist/adapters/klavo.d.mts",
+        "default": "./dist/adapters/klavo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/klavo.d.ts",
+        "default": "./dist/adapters/klavo.js"
+      }
+    },
+    "./xai": {
+      "import": {
+        "types": "./dist/adapters/xai.d.mts",
+        "default": "./dist/adapters/xai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/xai.d.ts",
+        "default": "./dist/adapters/xai.js"
+      }
+    },
+    "./ambient": {
+      "import": {
+        "types": "./dist/adapters/ambient.d.mts",
+        "default": "./dist/adapters/ambient.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ambient.d.ts",
+        "default": "./dist/adapters/ambient.js"
+      }
+    },
+    "./moark": {
+      "import": {
+        "types": "./dist/adapters/moark.d.mts",
+        "default": "./dist/adapters/moark.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/moark.d.ts",
+        "default": "./dist/adapters/moark.js"
+      }
+    },
+    "./requesty": {
+      "import": {
+        "types": "./dist/adapters/requesty.d.mts",
+        "default": "./dist/adapters/requesty.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/requesty.d.ts",
+        "default": "./dist/adapters/requesty.js"
+      }
+    },
+    "./aimlapi": {
+      "import": {
+        "types": "./dist/adapters/aimlapi.d.mts",
+        "default": "./dist/adapters/aimlapi.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aimlapi.d.ts",
+        "default": "./dist/adapters/aimlapi.js"
+      }
+    },
+    "./openreason": {
+      "import": {
+        "types": "./dist/adapters/openreason.d.mts",
+        "default": "./dist/adapters/openreason.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/openreason.d.ts",
+        "default": "./dist/adapters/openreason.js"
+      }
+    },
+    "./meta": {
+      "import": {
+        "types": "./dist/adapters/meta.d.mts",
+        "default": "./dist/adapters/meta.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/meta.d.ts",
+        "default": "./dist/adapters/meta.js"
+      }
+    },
+    "./modal": {
+      "import": {
+        "types": "./dist/adapters/modal.d.mts",
+        "default": "./dist/adapters/modal.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/modal.d.ts",
+        "default": "./dist/adapters/modal.js"
+      }
+    },
     "./hostinger-router": {
       "import": {
         "types": "./dist/adapters/hostinger-router.d.mts",
@@ -889,6 +2039,216 @@
       "require": {
         "types": "./dist/adapters/hostinger-router.d.ts",
         "default": "./dist/adapters/hostinger-router.js"
+      }
+    },
+    "./neuralwatt": {
+      "import": {
+        "types": "./dist/adapters/neuralwatt.d.mts",
+        "default": "./dist/adapters/neuralwatt.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/neuralwatt.d.ts",
+        "default": "./dist/adapters/neuralwatt.js"
+      }
+    },
+    "./adaption": {
+      "import": {
+        "types": "./dist/adapters/adaption.d.mts",
+        "default": "./dist/adapters/adaption.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/adaption.d.ts",
+        "default": "./dist/adapters/adaption.js"
+      }
+    },
+    "./infersia": {
+      "import": {
+        "types": "./dist/adapters/infersia.d.mts",
+        "default": "./dist/adapters/infersia.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/infersia.d.ts",
+        "default": "./dist/adapters/infersia.js"
+      }
+    },
+    "./llmgateway-providers": {
+      "import": {
+        "types": "./dist/adapters/llmgateway-providers.d.mts",
+        "default": "./dist/adapters/llmgateway-providers.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/llmgateway-providers.d.ts",
+        "default": "./dist/adapters/llmgateway-providers.js"
+      }
+    },
+    "./merge-gateway": {
+      "import": {
+        "types": "./dist/adapters/merge-gateway.d.mts",
+        "default": "./dist/adapters/merge-gateway.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/merge-gateway.d.ts",
+        "default": "./dist/adapters/merge-gateway.js"
+      }
+    },
+    "./gitlab": {
+      "import": {
+        "types": "./dist/adapters/gitlab.d.mts",
+        "default": "./dist/adapters/gitlab.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/gitlab.d.ts",
+        "default": "./dist/adapters/gitlab.js"
+      }
+    },
+    "./kilo": {
+      "import": {
+        "types": "./dist/adapters/kilo.d.mts",
+        "default": "./dist/adapters/kilo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kilo.d.ts",
+        "default": "./dist/adapters/kilo.js"
+      }
+    },
+    "./minimax-cn-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/minimax-cn-coding-plan.d.mts",
+        "default": "./dist/adapters/minimax-cn-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/minimax-cn-coding-plan.d.ts",
+        "default": "./dist/adapters/minimax-cn-coding-plan.js"
+      }
+    },
+    "./perplexity": {
+      "import": {
+        "types": "./dist/adapters/perplexity.d.mts",
+        "default": "./dist/adapters/perplexity.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/perplexity.d.ts",
+        "default": "./dist/adapters/perplexity.js"
+      }
+    },
+    "./sakana": {
+      "import": {
+        "types": "./dist/adapters/sakana.d.mts",
+        "default": "./dist/adapters/sakana.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sakana.d.ts",
+        "default": "./dist/adapters/sakana.js"
+      }
+    },
+    "./submodel": {
+      "import": {
+        "types": "./dist/adapters/submodel.d.mts",
+        "default": "./dist/adapters/submodel.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/submodel.d.ts",
+        "default": "./dist/adapters/submodel.js"
+      }
+    },
+    "./kuae-cloud-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/kuae-cloud-coding-plan.d.mts",
+        "default": "./dist/adapters/kuae-cloud-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kuae-cloud-coding-plan.d.ts",
+        "default": "./dist/adapters/kuae-cloud-coding-plan.js"
+      }
+    },
+    "./io-net": {
+      "import": {
+        "types": "./dist/adapters/io-net.d.mts",
+        "default": "./dist/adapters/io-net.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/io-net.d.ts",
+        "default": "./dist/adapters/io-net.js"
+      }
+    },
+    "./aigrow": {
+      "import": {
+        "types": "./dist/adapters/aigrow.d.mts",
+        "default": "./dist/adapters/aigrow.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aigrow.d.ts",
+        "default": "./dist/adapters/aigrow.js"
+      }
+    },
+    "./meganova": {
+      "import": {
+        "types": "./dist/adapters/meganova.d.mts",
+        "default": "./dist/adapters/meganova.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/meganova.d.ts",
+        "default": "./dist/adapters/meganova.js"
+      }
+    },
+    "./salad-cloud": {
+      "import": {
+        "types": "./dist/adapters/salad-cloud.d.mts",
+        "default": "./dist/adapters/salad-cloud.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/salad-cloud.d.ts",
+        "default": "./dist/adapters/salad-cloud.js"
+      }
+    },
+    "./ovhcloud": {
+      "import": {
+        "types": "./dist/adapters/ovhcloud.d.mts",
+        "default": "./dist/adapters/ovhcloud.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ovhcloud.d.ts",
+        "default": "./dist/adapters/ovhcloud.js"
+      }
+    },
+    "./xpersona": {
+      "import": {
+        "types": "./dist/adapters/xpersona.d.mts",
+        "default": "./dist/adapters/xpersona.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/xpersona.d.ts",
+        "default": "./dist/adapters/xpersona.js"
+      }
+    },
+    "./refuseless": {
+      "import": {
+        "types": "./dist/adapters/refuseless.d.mts",
+        "default": "./dist/adapters/refuseless.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/refuseless.d.ts",
+        "default": "./dist/adapters/refuseless.js"
+      }
+    },
+    "./huawei-maas": {
+      "import": {
+        "types": "./dist/adapters/huawei-maas.d.mts",
+        "default": "./dist/adapters/huawei-maas.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/huawei-maas.d.ts",
+        "default": "./dist/adapters/huawei-maas.js"
+      }
+    },
+    "./wally": {
+      "import": {
+        "types": "./dist/adapters/wally.d.mts",
+        "default": "./dist/adapters/wally.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/wally.d.ts",
+        "default": "./dist/adapters/wally.js"
       }
     },
     "./privatemode-ai": {
@@ -901,24 +2261,394 @@
         "default": "./dist/adapters/privatemode-ai.js"
       }
     },
-    "./302ai": {
+    "./modelis": {
       "import": {
-        "types": "./dist/adapters/302ai.d.mts",
-        "default": "./dist/adapters/302ai.mjs"
+        "types": "./dist/adapters/modelis.d.mts",
+        "default": "./dist/adapters/modelis.mjs"
       },
       "require": {
-        "types": "./dist/adapters/302ai.d.ts",
-        "default": "./dist/adapters/302ai.js"
+        "types": "./dist/adapters/modelis.d.ts",
+        "default": "./dist/adapters/modelis.js"
       }
     },
-    "./llmtech": {
+    "./alibaba-coding-plan-cn": {
       "import": {
-        "types": "./dist/adapters/llmtech.d.mts",
-        "default": "./dist/adapters/llmtech.mjs"
+        "types": "./dist/adapters/alibaba-coding-plan-cn.d.mts",
+        "default": "./dist/adapters/alibaba-coding-plan-cn.mjs"
       },
       "require": {
-        "types": "./dist/adapters/llmtech.d.ts",
-        "default": "./dist/adapters/llmtech.js"
+        "types": "./dist/adapters/alibaba-coding-plan-cn.d.ts",
+        "default": "./dist/adapters/alibaba-coding-plan-cn.js"
+      }
+    },
+    "./vultr": {
+      "import": {
+        "types": "./dist/adapters/vultr.d.mts",
+        "default": "./dist/adapters/vultr.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/vultr.d.ts",
+        "default": "./dist/adapters/vultr.js"
+      }
+    },
+    "./zhipuai-coding-plan": {
+      "import": {
+        "types": "./dist/adapters/zhipuai-coding-plan.d.mts",
+        "default": "./dist/adapters/zhipuai-coding-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zhipuai-coding-plan.d.ts",
+        "default": "./dist/adapters/zhipuai-coding-plan.js"
+      }
+    },
+    "./watt": {
+      "import": {
+        "types": "./dist/adapters/watt.d.mts",
+        "default": "./dist/adapters/watt.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/watt.d.ts",
+        "default": "./dist/adapters/watt.js"
+      }
+    },
+    "./powerspring": {
+      "import": {
+        "types": "./dist/adapters/powerspring.d.mts",
+        "default": "./dist/adapters/powerspring.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/powerspring.d.ts",
+        "default": "./dist/adapters/powerspring.js"
+      }
+    },
+    "./scx-ai": {
+      "import": {
+        "types": "./dist/adapters/scx-ai.d.mts",
+        "default": "./dist/adapters/scx-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/scx-ai.d.ts",
+        "default": "./dist/adapters/scx-ai.js"
+      }
+    },
+    "./alibaba-token-plan": {
+      "import": {
+        "types": "./dist/adapters/alibaba-token-plan.d.mts",
+        "default": "./dist/adapters/alibaba-token-plan.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/alibaba-token-plan.d.ts",
+        "default": "./dist/adapters/alibaba-token-plan.js"
+      }
+    },
+    "./auriko": {
+      "import": {
+        "types": "./dist/adapters/auriko.d.mts",
+        "default": "./dist/adapters/auriko.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/auriko.d.ts",
+        "default": "./dist/adapters/auriko.js"
+      }
+    },
+    "./fiftyx": {
+      "import": {
+        "types": "./dist/adapters/fiftyx.d.mts",
+        "default": "./dist/adapters/fiftyx.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/fiftyx.d.ts",
+        "default": "./dist/adapters/fiftyx.js"
+      }
+    },
+    "./zenifra": {
+      "import": {
+        "types": "./dist/adapters/zenifra.d.mts",
+        "default": "./dist/adapters/zenifra.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zenifra.d.ts",
+        "default": "./dist/adapters/zenifra.js"
+      }
+    },
+    "./scaleway": {
+      "import": {
+        "types": "./dist/adapters/scaleway.d.mts",
+        "default": "./dist/adapters/scaleway.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/scaleway.d.ts",
+        "default": "./dist/adapters/scaleway.js"
+      }
+    },
+    "./amd-tokenlab": {
+      "import": {
+        "types": "./dist/adapters/amd-tokenlab.d.mts",
+        "default": "./dist/adapters/amd-tokenlab.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/amd-tokenlab.d.ts",
+        "default": "./dist/adapters/amd-tokenlab.js"
+      }
+    },
+    "./togetherai": {
+      "import": {
+        "types": "./dist/adapters/togetherai.d.mts",
+        "default": "./dist/adapters/togetherai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/togetherai.d.ts",
+        "default": "./dist/adapters/togetherai.js"
+      }
+    },
+    "./claudinio": {
+      "import": {
+        "types": "./dist/adapters/claudinio.d.mts",
+        "default": "./dist/adapters/claudinio.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/claudinio.d.ts",
+        "default": "./dist/adapters/claudinio.js"
+      }
+    },
+    "./tenstorrent": {
+      "import": {
+        "types": "./dist/adapters/tenstorrent.d.mts",
+        "default": "./dist/adapters/tenstorrent.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tenstorrent.d.ts",
+        "default": "./dist/adapters/tenstorrent.js"
+      }
+    },
+    "./aki-io": {
+      "import": {
+        "types": "./dist/adapters/aki-io.d.mts",
+        "default": "./dist/adapters/aki-io.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/aki-io.d.ts",
+        "default": "./dist/adapters/aki-io.js"
+      }
+    },
+    "./moonshotai": {
+      "import": {
+        "types": "./dist/adapters/moonshotai.d.mts",
+        "default": "./dist/adapters/moonshotai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/moonshotai.d.ts",
+        "default": "./dist/adapters/moonshotai.js"
+      }
+    },
+    "./tokenlab": {
+      "import": {
+        "types": "./dist/adapters/tokenlab.d.mts",
+        "default": "./dist/adapters/tokenlab.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tokenlab.d.ts",
+        "default": "./dist/adapters/tokenlab.js"
+      }
+    },
+    "./gmicloud": {
+      "import": {
+        "types": "./dist/adapters/gmicloud.d.mts",
+        "default": "./dist/adapters/gmicloud.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/gmicloud.d.ts",
+        "default": "./dist/adapters/gmicloud.js"
+      }
+    },
+    "./siliconflow": {
+      "import": {
+        "types": "./dist/adapters/siliconflow.d.mts",
+        "default": "./dist/adapters/siliconflow.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/siliconflow.d.ts",
+        "default": "./dist/adapters/siliconflow.js"
+      }
+    },
+    "./liquid": {
+      "import": {
+        "types": "./dist/adapters/liquid.d.mts",
+        "default": "./dist/adapters/liquid.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/liquid.d.ts",
+        "default": "./dist/adapters/liquid.js"
+      }
+    },
+    "./byteplus": {
+      "import": {
+        "types": "./dist/adapters/byteplus.d.mts",
+        "default": "./dist/adapters/byteplus.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/byteplus.d.ts",
+        "default": "./dist/adapters/byteplus.js"
+      }
+    },
+    "./tokengo": {
+      "import": {
+        "types": "./dist/adapters/tokengo.d.mts",
+        "default": "./dist/adapters/tokengo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tokengo.d.ts",
+        "default": "./dist/adapters/tokengo.js"
+      }
+    },
+    "./nodecode": {
+      "import": {
+        "types": "./dist/adapters/nodecode.d.mts",
+        "default": "./dist/adapters/nodecode.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nodecode.d.ts",
+        "default": "./dist/adapters/nodecode.js"
+      }
+    },
+    "./phase": {
+      "import": {
+        "types": "./dist/adapters/phase.d.mts",
+        "default": "./dist/adapters/phase.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/phase.d.ts",
+        "default": "./dist/adapters/phase.js"
+      }
+    },
+    "./edenai": {
+      "import": {
+        "types": "./dist/adapters/edenai.d.mts",
+        "default": "./dist/adapters/edenai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/edenai.d.ts",
+        "default": "./dist/adapters/edenai.js"
+      }
+    },
+    "./jalapeno": {
+      "import": {
+        "types": "./dist/adapters/jalapeno.d.mts",
+        "default": "./dist/adapters/jalapeno.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/jalapeno.d.ts",
+        "default": "./dist/adapters/jalapeno.js"
+      }
+    },
+    "./impossibl": {
+      "import": {
+        "types": "./dist/adapters/impossibl.d.mts",
+        "default": "./dist/adapters/impossibl.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/impossibl.d.ts",
+        "default": "./dist/adapters/impossibl.js"
+      }
+    },
+    "./minimax": {
+      "import": {
+        "types": "./dist/adapters/minimax.d.mts",
+        "default": "./dist/adapters/minimax.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/minimax.d.ts",
+        "default": "./dist/adapters/minimax.js"
+      }
+    },
+    "./cerebras": {
+      "import": {
+        "types": "./dist/adapters/cerebras.d.mts",
+        "default": "./dist/adapters/cerebras.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cerebras.d.ts",
+        "default": "./dist/adapters/cerebras.js"
+      }
+    },
+    "./zerogpu": {
+      "import": {
+        "types": "./dist/adapters/zerogpu.d.mts",
+        "default": "./dist/adapters/zerogpu.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zerogpu.d.ts",
+        "default": "./dist/adapters/zerogpu.js"
+      }
+    },
+    "./deepinfra": {
+      "import": {
+        "types": "./dist/adapters/deepinfra.d.mts",
+        "default": "./dist/adapters/deepinfra.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/deepinfra.d.ts",
+        "default": "./dist/adapters/deepinfra.js"
+      }
+    },
+    "./kunavo": {
+      "import": {
+        "types": "./dist/adapters/kunavo.d.mts",
+        "default": "./dist/adapters/kunavo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/kunavo.d.ts",
+        "default": "./dist/adapters/kunavo.js"
+      }
+    },
+    "./standardcompute": {
+      "import": {
+        "types": "./dist/adapters/standardcompute.d.mts",
+        "default": "./dist/adapters/standardcompute.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/standardcompute.d.ts",
+        "default": "./dist/adapters/standardcompute.js"
+      }
+    },
+    "./alibaba-cn": {
+      "import": {
+        "types": "./dist/adapters/alibaba-cn.d.mts",
+        "default": "./dist/adapters/alibaba-cn.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/alibaba-cn.d.ts",
+        "default": "./dist/adapters/alibaba-cn.js"
+      }
+    },
+    "./confidential-ai": {
+      "import": {
+        "types": "./dist/adapters/confidential-ai.d.mts",
+        "default": "./dist/adapters/confidential-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/confidential-ai.d.ts",
+        "default": "./dist/adapters/confidential-ai.js"
+      }
+    },
+    "./logits": {
+      "import": {
+        "types": "./dist/adapters/logits.d.mts",
+        "default": "./dist/adapters/logits.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/logits.d.ts",
+        "default": "./dist/adapters/logits.js"
+      }
+    },
+    "./openai": {
+      "import": {
+        "types": "./dist/adapters/openai.d.mts",
+        "default": "./dist/adapters/openai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/openai.d.ts",
+        "default": "./dist/adapters/openai.js"
       }
     },
     "./openrouter": {
@@ -941,566 +2671,6 @@
         "default": "./dist/adapters/chutes.js"
       }
     },
-    "./qiniu-ai": {
-      "import": {
-        "types": "./dist/adapters/qiniu-ai.d.mts",
-        "default": "./dist/adapters/qiniu-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/qiniu-ai.d.ts",
-        "default": "./dist/adapters/qiniu-ai.js"
-      }
-    },
-    "./routing-run": {
-      "import": {
-        "types": "./dist/adapters/routing-run.d.mts",
-        "default": "./dist/adapters/routing-run.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/routing-run.d.ts",
-        "default": "./dist/adapters/routing-run.js"
-      }
-    },
-    "./ambient": {
-      "import": {
-        "types": "./dist/adapters/ambient.d.mts",
-        "default": "./dist/adapters/ambient.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ambient.d.ts",
-        "default": "./dist/adapters/ambient.js"
-      }
-    },
-    "./kimi-code-plan-global": {
-      "import": {
-        "types": "./dist/adapters/kimi-code-plan-global.d.mts",
-        "default": "./dist/adapters/kimi-code-plan-global.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kimi-code-plan-global.d.ts",
-        "default": "./dist/adapters/kimi-code-plan-global.js"
-      }
-    },
-    "./verda": {
-      "import": {
-        "types": "./dist/adapters/verda.d.mts",
-        "default": "./dist/adapters/verda.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/verda.d.ts",
-        "default": "./dist/adapters/verda.js"
-      }
-    },
-    "./inferx": {
-      "import": {
-        "types": "./dist/adapters/inferx.d.mts",
-        "default": "./dist/adapters/inferx.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inferx.d.ts",
-        "default": "./dist/adapters/inferx.js"
-      }
-    },
-    "./lowrouter": {
-      "import": {
-        "types": "./dist/adapters/lowrouter.d.mts",
-        "default": "./dist/adapters/lowrouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/lowrouter.d.ts",
-        "default": "./dist/adapters/lowrouter.js"
-      }
-    },
-    "./tinfoil": {
-      "import": {
-        "types": "./dist/adapters/tinfoil.d.mts",
-        "default": "./dist/adapters/tinfoil.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tinfoil.d.ts",
-        "default": "./dist/adapters/tinfoil.js"
-      }
-    },
-    "./phala": {
-      "import": {
-        "types": "./dist/adapters/phala.d.mts",
-        "default": "./dist/adapters/phala.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/phala.d.ts",
-        "default": "./dist/adapters/phala.js"
-      }
-    },
-    "./scx-ai": {
-      "import": {
-        "types": "./dist/adapters/scx-ai.d.mts",
-        "default": "./dist/adapters/scx-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/scx-ai.d.ts",
-        "default": "./dist/adapters/scx-ai.js"
-      }
-    },
-    "./aimlapi": {
-      "import": {
-        "types": "./dist/adapters/aimlapi.d.mts",
-        "default": "./dist/adapters/aimlapi.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/aimlapi.d.ts",
-        "default": "./dist/adapters/aimlapi.js"
-      }
-    },
-    "./aixy": {
-      "import": {
-        "types": "./dist/adapters/aixy.d.mts",
-        "default": "./dist/adapters/aixy.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/aixy.d.ts",
-        "default": "./dist/adapters/aixy.js"
-      }
-    },
-    "./cohere": {
-      "import": {
-        "types": "./dist/adapters/cohere.d.mts",
-        "default": "./dist/adapters/cohere.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cohere.d.ts",
-        "default": "./dist/adapters/cohere.js"
-      }
-    },
-    "./jad-ai": {
-      "import": {
-        "types": "./dist/adapters/jad-ai.d.mts",
-        "default": "./dist/adapters/jad-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/jad-ai.d.ts",
-        "default": "./dist/adapters/jad-ai.js"
-      }
-    },
-    "./huggingface": {
-      "import": {
-        "types": "./dist/adapters/huggingface.d.mts",
-        "default": "./dist/adapters/huggingface.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/huggingface.d.ts",
-        "default": "./dist/adapters/huggingface.js"
-      }
-    },
-    "./zenmux": {
-      "import": {
-        "types": "./dist/adapters/zenmux.d.mts",
-        "default": "./dist/adapters/zenmux.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zenmux.d.ts",
-        "default": "./dist/adapters/zenmux.js"
-      }
-    },
-    "./kimi-code-plan-cn": {
-      "import": {
-        "types": "./dist/adapters/kimi-code-plan-cn.d.mts",
-        "default": "./dist/adapters/kimi-code-plan-cn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kimi-code-plan-cn.d.ts",
-        "default": "./dist/adapters/kimi-code-plan-cn.js"
-      }
-    },
-    "./gitlab": {
-      "import": {
-        "types": "./dist/adapters/gitlab.d.mts",
-        "default": "./dist/adapters/gitlab.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/gitlab.d.ts",
-        "default": "./dist/adapters/gitlab.js"
-      }
-    },
-    "./infomaniak": {
-      "import": {
-        "types": "./dist/adapters/infomaniak.d.mts",
-        "default": "./dist/adapters/infomaniak.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/infomaniak.d.ts",
-        "default": "./dist/adapters/infomaniak.js"
-      }
-    },
-    "./graphn": {
-      "import": {
-        "types": "./dist/adapters/graphn.d.mts",
-        "default": "./dist/adapters/graphn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/graphn.d.ts",
-        "default": "./dist/adapters/graphn.js"
-      }
-    },
-    "./freemodel": {
-      "import": {
-        "types": "./dist/adapters/freemodel.d.mts",
-        "default": "./dist/adapters/freemodel.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/freemodel.d.ts",
-        "default": "./dist/adapters/freemodel.js"
-      }
-    },
-    "./scaleway": {
-      "import": {
-        "types": "./dist/adapters/scaleway.d.mts",
-        "default": "./dist/adapters/scaleway.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/scaleway.d.ts",
-        "default": "./dist/adapters/scaleway.js"
-      }
-    },
-    "./hubris": {
-      "import": {
-        "types": "./dist/adapters/hubris.d.mts",
-        "default": "./dist/adapters/hubris.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/hubris.d.ts",
-        "default": "./dist/adapters/hubris.js"
-      }
-    },
-    "./nokeep": {
-      "import": {
-        "types": "./dist/adapters/nokeep.d.mts",
-        "default": "./dist/adapters/nokeep.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nokeep.d.ts",
-        "default": "./dist/adapters/nokeep.js"
-      }
-    },
-    "./phase": {
-      "import": {
-        "types": "./dist/adapters/phase.d.mts",
-        "default": "./dist/adapters/phase.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/phase.d.ts",
-        "default": "./dist/adapters/phase.js"
-      }
-    },
-    "./agnes": {
-      "import": {
-        "types": "./dist/adapters/agnes.d.mts",
-        "default": "./dist/adapters/agnes.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/agnes.d.ts",
-        "default": "./dist/adapters/agnes.js"
-      }
-    },
-    "./concentrate": {
-      "import": {
-        "types": "./dist/adapters/concentrate.d.mts",
-        "default": "./dist/adapters/concentrate.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/concentrate.d.ts",
-        "default": "./dist/adapters/concentrate.js"
-      }
-    },
-    "./commandcode": {
-      "import": {
-        "types": "./dist/adapters/commandcode.d.mts",
-        "default": "./dist/adapters/commandcode.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/commandcode.d.ts",
-        "default": "./dist/adapters/commandcode.js"
-      }
-    },
-    "./fiftyx": {
-      "import": {
-        "types": "./dist/adapters/fiftyx.d.mts",
-        "default": "./dist/adapters/fiftyx.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/fiftyx.d.ts",
-        "default": "./dist/adapters/fiftyx.js"
-      }
-    },
-    "./bee": {
-      "import": {
-        "types": "./dist/adapters/bee.d.mts",
-        "default": "./dist/adapters/bee.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/bee.d.ts",
-        "default": "./dist/adapters/bee.js"
-      }
-    },
-    "./gmicloud": {
-      "import": {
-        "types": "./dist/adapters/gmicloud.d.mts",
-        "default": "./dist/adapters/gmicloud.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/gmicloud.d.ts",
-        "default": "./dist/adapters/gmicloud.js"
-      }
-    },
-    "./poe": {
-      "import": {
-        "types": "./dist/adapters/poe.d.mts",
-        "default": "./dist/adapters/poe.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/poe.d.ts",
-        "default": "./dist/adapters/poe.js"
-      }
-    },
-    "./xiaomi": {
-      "import": {
-        "types": "./dist/adapters/xiaomi.d.mts",
-        "default": "./dist/adapters/xiaomi.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/xiaomi.d.ts",
-        "default": "./dist/adapters/xiaomi.js"
-      }
-    },
-    "./ai-router": {
-      "import": {
-        "types": "./dist/adapters/ai-router.d.mts",
-        "default": "./dist/adapters/ai-router.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ai-router.d.ts",
-        "default": "./dist/adapters/ai-router.js"
-      }
-    },
-    "./cedarllm": {
-      "import": {
-        "types": "./dist/adapters/cedarllm.d.mts",
-        "default": "./dist/adapters/cedarllm.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cedarllm.d.ts",
-        "default": "./dist/adapters/cedarllm.js"
-      }
-    },
-    "./nearai": {
-      "import": {
-        "types": "./dist/adapters/nearai.d.mts",
-        "default": "./dist/adapters/nearai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nearai.d.ts",
-        "default": "./dist/adapters/nearai.js"
-      }
-    },
-    "./standardcompute": {
-      "import": {
-        "types": "./dist/adapters/standardcompute.d.mts",
-        "default": "./dist/adapters/standardcompute.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/standardcompute.d.ts",
-        "default": "./dist/adapters/standardcompute.js"
-      }
-    },
-    "./uplinkswitch": {
-      "import": {
-        "types": "./dist/adapters/uplinkswitch.d.mts",
-        "default": "./dist/adapters/uplinkswitch.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/uplinkswitch.d.ts",
-        "default": "./dist/adapters/uplinkswitch.js"
-      }
-    },
-    "./hpc-ai": {
-      "import": {
-        "types": "./dist/adapters/hpc-ai.d.mts",
-        "default": "./dist/adapters/hpc-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/hpc-ai.d.ts",
-        "default": "./dist/adapters/hpc-ai.js"
-      }
-    },
-    "./qihang-ai": {
-      "import": {
-        "types": "./dist/adapters/qihang-ai.d.mts",
-        "default": "./dist/adapters/qihang-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/qihang-ai.d.ts",
-        "default": "./dist/adapters/qihang-ai.js"
-      }
-    },
-    "./groq": {
-      "import": {
-        "types": "./dist/adapters/groq.d.mts",
-        "default": "./dist/adapters/groq.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/groq.d.ts",
-        "default": "./dist/adapters/groq.js"
-      }
-    },
-    "./meragpt": {
-      "import": {
-        "types": "./dist/adapters/meragpt.d.mts",
-        "default": "./dist/adapters/meragpt.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/meragpt.d.ts",
-        "default": "./dist/adapters/meragpt.js"
-      }
-    },
-    "./minimax-cn": {
-      "import": {
-        "types": "./dist/adapters/minimax-cn.d.mts",
-        "default": "./dist/adapters/minimax-cn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/minimax-cn.d.ts",
-        "default": "./dist/adapters/minimax-cn.js"
-      }
-    },
-    "./synthorai": {
-      "import": {
-        "types": "./dist/adapters/synthorai.d.mts",
-        "default": "./dist/adapters/synthorai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/synthorai.d.ts",
-        "default": "./dist/adapters/synthorai.js"
-      }
-    },
-    "./ovhcloud": {
-      "import": {
-        "types": "./dist/adapters/ovhcloud.d.mts",
-        "default": "./dist/adapters/ovhcloud.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ovhcloud.d.ts",
-        "default": "./dist/adapters/ovhcloud.js"
-      }
-    },
-    "./sensenova": {
-      "import": {
-        "types": "./dist/adapters/sensenova.d.mts",
-        "default": "./dist/adapters/sensenova.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sensenova.d.ts",
-        "default": "./dist/adapters/sensenova.js"
-      }
-    },
-    "./nan": {
-      "import": {
-        "types": "./dist/adapters/nan.d.mts",
-        "default": "./dist/adapters/nan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nan.d.ts",
-        "default": "./dist/adapters/nan.js"
-      }
-    },
-    "./neon": {
-      "import": {
-        "types": "./dist/adapters/neon.d.mts",
-        "default": "./dist/adapters/neon.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/neon.d.ts",
-        "default": "./dist/adapters/neon.js"
-      }
-    },
-    "./keln": {
-      "import": {
-        "types": "./dist/adapters/keln.d.mts",
-        "default": "./dist/adapters/keln.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/keln.d.ts",
-        "default": "./dist/adapters/keln.js"
-      }
-    },
-    "./primalabs": {
-      "import": {
-        "types": "./dist/adapters/primalabs.d.mts",
-        "default": "./dist/adapters/primalabs.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/primalabs.d.ts",
-        "default": "./dist/adapters/primalabs.js"
-      }
-    },
-    "./stackit": {
-      "import": {
-        "types": "./dist/adapters/stackit.d.mts",
-        "default": "./dist/adapters/stackit.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/stackit.d.ts",
-        "default": "./dist/adapters/stackit.js"
-      }
-    },
-    "./alibaba-token-plan-cn": {
-      "import": {
-        "types": "./dist/adapters/alibaba-token-plan-cn.d.mts",
-        "default": "./dist/adapters/alibaba-token-plan-cn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/alibaba-token-plan-cn.d.ts",
-        "default": "./dist/adapters/alibaba-token-plan-cn.js"
-      }
-    },
-    "./sakana": {
-      "import": {
-        "types": "./dist/adapters/sakana.d.mts",
-        "default": "./dist/adapters/sakana.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sakana.d.ts",
-        "default": "./dist/adapters/sakana.js"
-      }
-    },
-    "./auriko": {
-      "import": {
-        "types": "./dist/adapters/auriko.d.mts",
-        "default": "./dist/adapters/auriko.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/auriko.d.ts",
-        "default": "./dist/adapters/auriko.js"
-      }
-    },
-    "./augure": {
-      "import": {
-        "types": "./dist/adapters/augure.d.mts",
-        "default": "./dist/adapters/augure.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/augure.d.ts",
-        "default": "./dist/adapters/augure.js"
-      }
-    },
-    "./umans-ai": {
-      "import": {
-        "types": "./dist/adapters/umans-ai.d.mts",
-        "default": "./dist/adapters/umans-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/umans-ai.d.ts",
-        "default": "./dist/adapters/umans-ai.js"
-      }
-    },
     "./lyceum": {
       "import": {
         "types": "./dist/adapters/lyceum.d.mts",
@@ -1509,346 +2679,6 @@
       "require": {
         "types": "./dist/adapters/lyceum.d.ts",
         "default": "./dist/adapters/lyceum.js"
-      }
-    },
-    "./nodecode": {
-      "import": {
-        "types": "./dist/adapters/nodecode.d.mts",
-        "default": "./dist/adapters/nodecode.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nodecode.d.ts",
-        "default": "./dist/adapters/nodecode.js"
-      }
-    },
-    "./tencent-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/tencent-coding-plan.d.mts",
-        "default": "./dist/adapters/tencent-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tencent-coding-plan.d.ts",
-        "default": "./dist/adapters/tencent-coding-plan.js"
-      }
-    },
-    "./runinfra": {
-      "import": {
-        "types": "./dist/adapters/runinfra.d.mts",
-        "default": "./dist/adapters/runinfra.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/runinfra.d.ts",
-        "default": "./dist/adapters/runinfra.js"
-      }
-    },
-    "./sap-ai-core": {
-      "import": {
-        "types": "./dist/adapters/sap-ai-core.d.mts",
-        "default": "./dist/adapters/sap-ai-core.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sap-ai-core.d.ts",
-        "default": "./dist/adapters/sap-ai-core.js"
-      }
-    },
-    "./moneo": {
-      "import": {
-        "types": "./dist/adapters/moneo.d.mts",
-        "default": "./dist/adapters/moneo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/moneo.d.ts",
-        "default": "./dist/adapters/moneo.js"
-      }
-    },
-    "./refuseless": {
-      "import": {
-        "types": "./dist/adapters/refuseless.d.mts",
-        "default": "./dist/adapters/refuseless.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/refuseless.d.ts",
-        "default": "./dist/adapters/refuseless.js"
-      }
-    },
-    "./tencent-tokenhub": {
-      "import": {
-        "types": "./dist/adapters/tencent-tokenhub.d.mts",
-        "default": "./dist/adapters/tencent-tokenhub.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tencent-tokenhub.d.ts",
-        "default": "./dist/adapters/tencent-tokenhub.js"
-      }
-    },
-    "./aigrow": {
-      "import": {
-        "types": "./dist/adapters/aigrow.d.mts",
-        "default": "./dist/adapters/aigrow.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/aigrow.d.ts",
-        "default": "./dist/adapters/aigrow.js"
-      }
-    },
-    "./amd": {
-      "import": {
-        "types": "./dist/adapters/amd.d.mts",
-        "default": "./dist/adapters/amd.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/amd.d.ts",
-        "default": "./dist/adapters/amd.js"
-      }
-    },
-    "./lmstudio": {
-      "import": {
-        "types": "./dist/adapters/lmstudio.d.mts",
-        "default": "./dist/adapters/lmstudio.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/lmstudio.d.ts",
-        "default": "./dist/adapters/lmstudio.js"
-      }
-    },
-    "./openreason": {
-      "import": {
-        "types": "./dist/adapters/openreason.d.mts",
-        "default": "./dist/adapters/openreason.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/openreason.d.ts",
-        "default": "./dist/adapters/openreason.js"
-      }
-    },
-    "./joingonka": {
-      "import": {
-        "types": "./dist/adapters/joingonka.d.mts",
-        "default": "./dist/adapters/joingonka.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/joingonka.d.ts",
-        "default": "./dist/adapters/joingonka.js"
-      }
-    },
-    "./klavo": {
-      "import": {
-        "types": "./dist/adapters/klavo.d.mts",
-        "default": "./dist/adapters/klavo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/klavo.d.ts",
-        "default": "./dist/adapters/klavo.js"
-      }
-    },
-    "./obscurify": {
-      "import": {
-        "types": "./dist/adapters/obscurify.d.mts",
-        "default": "./dist/adapters/obscurify.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/obscurify.d.ts",
-        "default": "./dist/adapters/obscurify.js"
-      }
-    },
-    "./hyper": {
-      "import": {
-        "types": "./dist/adapters/hyper.d.mts",
-        "default": "./dist/adapters/hyper.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/hyper.d.ts",
-        "default": "./dist/adapters/hyper.js"
-      }
-    },
-    "./adzuki": {
-      "import": {
-        "types": "./dist/adapters/adzuki.d.mts",
-        "default": "./dist/adapters/adzuki.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/adzuki.d.ts",
-        "default": "./dist/adapters/adzuki.js"
-      }
-    },
-    "./requesty": {
-      "import": {
-        "types": "./dist/adapters/requesty.d.mts",
-        "default": "./dist/adapters/requesty.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/requesty.d.ts",
-        "default": "./dist/adapters/requesty.js"
-      }
-    },
-    "./zhipuai": {
-      "import": {
-        "types": "./dist/adapters/zhipuai.d.mts",
-        "default": "./dist/adapters/zhipuai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zhipuai.d.ts",
-        "default": "./dist/adapters/zhipuai.js"
-      }
-    },
-    "./uncensuredai": {
-      "import": {
-        "types": "./dist/adapters/uncensuredai.d.mts",
-        "default": "./dist/adapters/uncensuredai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/uncensuredai.d.ts",
-        "default": "./dist/adapters/uncensuredai.js"
-      }
-    },
-    "./opper": {
-      "import": {
-        "types": "./dist/adapters/opper.d.mts",
-        "default": "./dist/adapters/opper.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/opper.d.ts",
-        "default": "./dist/adapters/opper.js"
-      }
-    },
-    "./venice": {
-      "import": {
-        "types": "./dist/adapters/venice.d.mts",
-        "default": "./dist/adapters/venice.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/venice.d.ts",
-        "default": "./dist/adapters/venice.js"
-      }
-    },
-    "./aipg": {
-      "import": {
-        "types": "./dist/adapters/aipg.d.mts",
-        "default": "./dist/adapters/aipg.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/aipg.d.ts",
-        "default": "./dist/adapters/aipg.js"
-      }
-    },
-    "./oathbreaker": {
-      "import": {
-        "types": "./dist/adapters/oathbreaker.d.mts",
-        "default": "./dist/adapters/oathbreaker.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/oathbreaker.d.ts",
-        "default": "./dist/adapters/oathbreaker.js"
-      }
-    },
-    "./xiaomi-token-plan-ams": {
-      "import": {
-        "types": "./dist/adapters/xiaomi-token-plan-ams.d.mts",
-        "default": "./dist/adapters/xiaomi-token-plan-ams.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/xiaomi-token-plan-ams.d.ts",
-        "default": "./dist/adapters/xiaomi-token-plan-ams.js"
-      }
-    },
-    "./anthropic": {
-      "import": {
-        "types": "./dist/adapters/anthropic.d.mts",
-        "default": "./dist/adapters/anthropic.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/anthropic.d.ts",
-        "default": "./dist/adapters/anthropic.js"
-      }
-    },
-    "./alibaba-token-plan": {
-      "import": {
-        "types": "./dist/adapters/alibaba-token-plan.d.mts",
-        "default": "./dist/adapters/alibaba-token-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/alibaba-token-plan.d.ts",
-        "default": "./dist/adapters/alibaba-token-plan.js"
-      }
-    },
-    "./ofox": {
-      "import": {
-        "types": "./dist/adapters/ofox.d.mts",
-        "default": "./dist/adapters/ofox.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ofox.d.ts",
-        "default": "./dist/adapters/ofox.js"
-      }
-    },
-    "./helicone": {
-      "import": {
-        "types": "./dist/adapters/helicone.d.mts",
-        "default": "./dist/adapters/helicone.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/helicone.d.ts",
-        "default": "./dist/adapters/helicone.js"
-      }
-    },
-    "./snowflake-cortex": {
-      "import": {
-        "types": "./dist/adapters/snowflake-cortex.d.mts",
-        "default": "./dist/adapters/snowflake-cortex.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/snowflake-cortex.d.ts",
-        "default": "./dist/adapters/snowflake-cortex.js"
-      }
-    },
-    "./inferall": {
-      "import": {
-        "types": "./dist/adapters/inferall.d.mts",
-        "default": "./dist/adapters/inferall.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inferall.d.ts",
-        "default": "./dist/adapters/inferall.js"
-      }
-    },
-    "./atomic-chat": {
-      "import": {
-        "types": "./dist/adapters/atomic-chat.d.mts",
-        "default": "./dist/adapters/atomic-chat.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/atomic-chat.d.ts",
-        "default": "./dist/adapters/atomic-chat.js"
-      }
-    },
-    "./subconscious": {
-      "import": {
-        "types": "./dist/adapters/subconscious.d.mts",
-        "default": "./dist/adapters/subconscious.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/subconscious.d.ts",
-        "default": "./dist/adapters/subconscious.js"
-      }
-    },
-    "./jiekou": {
-      "import": {
-        "types": "./dist/adapters/jiekou.d.mts",
-        "default": "./dist/adapters/jiekou.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/jiekou.d.ts",
-        "default": "./dist/adapters/jiekou.js"
-      }
-    },
-    "./infersia": {
-      "import": {
-        "types": "./dist/adapters/infersia.d.mts",
-        "default": "./dist/adapters/infersia.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/infersia.d.ts",
-        "default": "./dist/adapters/infersia.js"
       }
     },
     "./dothoosh": {
@@ -1861,294 +2691,14 @@
         "default": "./dist/adapters/dothoosh.js"
       }
     },
-    "./bumo": {
+    "./inceptron": {
       "import": {
-        "types": "./dist/adapters/bumo.d.mts",
-        "default": "./dist/adapters/bumo.mjs"
+        "types": "./dist/adapters/inceptron.d.mts",
+        "default": "./dist/adapters/inceptron.mjs"
       },
       "require": {
-        "types": "./dist/adapters/bumo.d.ts",
-        "default": "./dist/adapters/bumo.js"
-      }
-    },
-    "./iteracompute": {
-      "import": {
-        "types": "./dist/adapters/iteracompute.d.mts",
-        "default": "./dist/adapters/iteracompute.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/iteracompute.d.ts",
-        "default": "./dist/adapters/iteracompute.js"
-      }
-    },
-    "./frequency": {
-      "import": {
-        "types": "./dist/adapters/frequency.d.mts",
-        "default": "./dist/adapters/frequency.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/frequency.d.ts",
-        "default": "./dist/adapters/frequency.js"
-      }
-    },
-    "./moark": {
-      "import": {
-        "types": "./dist/adapters/moark.d.mts",
-        "default": "./dist/adapters/moark.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/moark.d.ts",
-        "default": "./dist/adapters/moark.js"
-      }
-    },
-    "./tokenlab": {
-      "import": {
-        "types": "./dist/adapters/tokenlab.d.mts",
-        "default": "./dist/adapters/tokenlab.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tokenlab.d.ts",
-        "default": "./dist/adapters/tokenlab.js"
-      }
-    },
-    "./meganova": {
-      "import": {
-        "types": "./dist/adapters/meganova.d.mts",
-        "default": "./dist/adapters/meganova.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/meganova.d.ts",
-        "default": "./dist/adapters/meganova.js"
-      }
-    },
-    "./pendra": {
-      "import": {
-        "types": "./dist/adapters/pendra.d.mts",
-        "default": "./dist/adapters/pendra.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/pendra.d.ts",
-        "default": "./dist/adapters/pendra.js"
-      }
-    },
-    "./powerspring": {
-      "import": {
-        "types": "./dist/adapters/powerspring.d.mts",
-        "default": "./dist/adapters/powerspring.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/powerspring.d.ts",
-        "default": "./dist/adapters/powerspring.js"
-      }
-    },
-    "./adaption": {
-      "import": {
-        "types": "./dist/adapters/adaption.d.mts",
-        "default": "./dist/adapters/adaption.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/adaption.d.ts",
-        "default": "./dist/adapters/adaption.js"
-      }
-    },
-    "./zerogpu": {
-      "import": {
-        "types": "./dist/adapters/zerogpu.d.mts",
-        "default": "./dist/adapters/zerogpu.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zerogpu.d.ts",
-        "default": "./dist/adapters/zerogpu.js"
-      }
-    },
-    "./tencent-token-plan": {
-      "import": {
-        "types": "./dist/adapters/tencent-token-plan.d.mts",
-        "default": "./dist/adapters/tencent-token-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tencent-token-plan.d.ts",
-        "default": "./dist/adapters/tencent-token-plan.js"
-      }
-    },
-    "./inception": {
-      "import": {
-        "types": "./dist/adapters/inception.d.mts",
-        "default": "./dist/adapters/inception.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inception.d.ts",
-        "default": "./dist/adapters/inception.js"
-      }
-    },
-    "./digitalocean": {
-      "import": {
-        "types": "./dist/adapters/digitalocean.d.mts",
-        "default": "./dist/adapters/digitalocean.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/digitalocean.d.ts",
-        "default": "./dist/adapters/digitalocean.js"
-      }
-    },
-    "./merge-gateway": {
-      "import": {
-        "types": "./dist/adapters/merge-gateway.d.mts",
-        "default": "./dist/adapters/merge-gateway.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/merge-gateway.d.ts",
-        "default": "./dist/adapters/merge-gateway.js"
-      }
-    },
-    "./modal": {
-      "import": {
-        "types": "./dist/adapters/modal.d.mts",
-        "default": "./dist/adapters/modal.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/modal.d.ts",
-        "default": "./dist/adapters/modal.js"
-      }
-    },
-    "./autarcho": {
-      "import": {
-        "types": "./dist/adapters/autarcho.d.mts",
-        "default": "./dist/adapters/autarcho.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/autarcho.d.ts",
-        "default": "./dist/adapters/autarcho.js"
-      }
-    },
-    "./teapot-router": {
-      "import": {
-        "types": "./dist/adapters/teapot-router.d.mts",
-        "default": "./dist/adapters/teapot-router.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/teapot-router.d.ts",
-        "default": "./dist/adapters/teapot-router.js"
-      }
-    },
-    "./tokenify": {
-      "import": {
-        "types": "./dist/adapters/tokenify.d.mts",
-        "default": "./dist/adapters/tokenify.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tokenify.d.ts",
-        "default": "./dist/adapters/tokenify.js"
-      }
-    },
-    "./inference": {
-      "import": {
-        "types": "./dist/adapters/inference.d.mts",
-        "default": "./dist/adapters/inference.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inference.d.ts",
-        "default": "./dist/adapters/inference.js"
-      }
-    },
-    "./munito": {
-      "import": {
-        "types": "./dist/adapters/munito.d.mts",
-        "default": "./dist/adapters/munito.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/munito.d.ts",
-        "default": "./dist/adapters/munito.js"
-      }
-    },
-    "./meta": {
-      "import": {
-        "types": "./dist/adapters/meta.d.mts",
-        "default": "./dist/adapters/meta.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/meta.d.ts",
-        "default": "./dist/adapters/meta.js"
-      }
-    },
-    "./wafer.ai": {
-      "import": {
-        "types": "./dist/adapters/wafer.ai.d.mts",
-        "default": "./dist/adapters/wafer.ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/wafer.ai.d.ts",
-        "default": "./dist/adapters/wafer.ai.js"
-      }
-    },
-    "./tenstorrent": {
-      "import": {
-        "types": "./dist/adapters/tenstorrent.d.mts",
-        "default": "./dist/adapters/tenstorrent.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tenstorrent.d.ts",
-        "default": "./dist/adapters/tenstorrent.js"
-      }
-    },
-    "./kitani": {
-      "import": {
-        "types": "./dist/adapters/kitani.d.mts",
-        "default": "./dist/adapters/kitani.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kitani.d.ts",
-        "default": "./dist/adapters/kitani.js"
-      }
-    },
-    "./volcengine": {
-      "import": {
-        "types": "./dist/adapters/volcengine.d.mts",
-        "default": "./dist/adapters/volcengine.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/volcengine.d.ts",
-        "default": "./dist/adapters/volcengine.js"
-      }
-    },
-    "./kenari": {
-      "import": {
-        "types": "./dist/adapters/kenari.d.mts",
-        "default": "./dist/adapters/kenari.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kenari.d.ts",
-        "default": "./dist/adapters/kenari.js"
-      }
-    },
-    "./greenpt": {
-      "import": {
-        "types": "./dist/adapters/greenpt.d.mts",
-        "default": "./dist/adapters/greenpt.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/greenpt.d.ts",
-        "default": "./dist/adapters/greenpt.js"
-      }
-    },
-    "./drun": {
-      "import": {
-        "types": "./dist/adapters/drun.d.mts",
-        "default": "./dist/adapters/drun.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/drun.d.ts",
-        "default": "./dist/adapters/drun.js"
-      }
-    },
-    "./cheapest-token": {
-      "import": {
-        "types": "./dist/adapters/cheapest-token.d.mts",
-        "default": "./dist/adapters/cheapest-token.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cheapest-token.d.ts",
-        "default": "./dist/adapters/cheapest-token.js"
+        "types": "./dist/adapters/inceptron.d.ts",
+        "default": "./dist/adapters/inceptron.js"
       }
     },
     "./moonshotai-cn": {
@@ -2161,504 +2711,24 @@
         "default": "./dist/adapters/moonshotai-cn.js"
       }
     },
-    "./kunavo": {
+    "./azure-cognitive-services": {
       "import": {
-        "types": "./dist/adapters/kunavo.d.mts",
-        "default": "./dist/adapters/kunavo.mjs"
+        "types": "./dist/adapters/azure-cognitive-services.d.mts",
+        "default": "./dist/adapters/azure-cognitive-services.mjs"
       },
       "require": {
-        "types": "./dist/adapters/kunavo.d.ts",
-        "default": "./dist/adapters/kunavo.js"
+        "types": "./dist/adapters/azure-cognitive-services.d.ts",
+        "default": "./dist/adapters/azure-cognitive-services.js"
       }
     },
-    "./regolo-ai": {
+    "./inception": {
       "import": {
-        "types": "./dist/adapters/regolo-ai.d.mts",
-        "default": "./dist/adapters/regolo-ai.mjs"
+        "types": "./dist/adapters/inception.d.mts",
+        "default": "./dist/adapters/inception.mjs"
       },
       "require": {
-        "types": "./dist/adapters/regolo-ai.d.ts",
-        "default": "./dist/adapters/regolo-ai.js"
-      }
-    },
-    "./modelis": {
-      "import": {
-        "types": "./dist/adapters/modelis.d.mts",
-        "default": "./dist/adapters/modelis.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/modelis.d.ts",
-        "default": "./dist/adapters/modelis.js"
-      }
-    },
-    "./alibaba-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/alibaba-coding-plan.d.mts",
-        "default": "./dist/adapters/alibaba-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/alibaba-coding-plan.d.ts",
-        "default": "./dist/adapters/alibaba-coding-plan.js"
-      }
-    },
-    "./watsonx": {
-      "import": {
-        "types": "./dist/adapters/watsonx.d.mts",
-        "default": "./dist/adapters/watsonx.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/watsonx.d.ts",
-        "default": "./dist/adapters/watsonx.js"
-      }
-    },
-    "./cloudflare-workers-ai": {
-      "import": {
-        "types": "./dist/adapters/cloudflare-workers-ai.d.mts",
-        "default": "./dist/adapters/cloudflare-workers-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cloudflare-workers-ai.d.ts",
-        "default": "./dist/adapters/cloudflare-workers-ai.js"
-      }
-    },
-    "./minimax-cn-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/minimax-cn-coding-plan.d.mts",
-        "default": "./dist/adapters/minimax-cn-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/minimax-cn-coding-plan.d.ts",
-        "default": "./dist/adapters/minimax-cn-coding-plan.js"
-      }
-    },
-    "./aihubmix": {
-      "import": {
-        "types": "./dist/adapters/aihubmix.d.mts",
-        "default": "./dist/adapters/aihubmix.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/aihubmix.d.ts",
-        "default": "./dist/adapters/aihubmix.js"
-      }
-    },
-    "./byteplus": {
-      "import": {
-        "types": "./dist/adapters/byteplus.d.mts",
-        "default": "./dist/adapters/byteplus.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/byteplus.d.ts",
-        "default": "./dist/adapters/byteplus.js"
-      }
-    },
-    "./evroc": {
-      "import": {
-        "types": "./dist/adapters/evroc.d.mts",
-        "default": "./dist/adapters/evroc.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/evroc.d.ts",
-        "default": "./dist/adapters/evroc.js"
-      }
-    },
-    "./inferenceapis": {
-      "import": {
-        "types": "./dist/adapters/inferenceapis.d.mts",
-        "default": "./dist/adapters/inferenceapis.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inferenceapis.d.ts",
-        "default": "./dist/adapters/inferenceapis.js"
-      }
-    },
-    "./oci": {
-      "import": {
-        "types": "./dist/adapters/oci.d.mts",
-        "default": "./dist/adapters/oci.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/oci.d.ts",
-        "default": "./dist/adapters/oci.js"
-      }
-    },
-    "./vercel": {
-      "import": {
-        "types": "./dist/adapters/vercel.d.mts",
-        "default": "./dist/adapters/vercel.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/vercel.d.ts",
-        "default": "./dist/adapters/vercel.js"
-      }
-    },
-    "./cloudferro-sherlock": {
-      "import": {
-        "types": "./dist/adapters/cloudferro-sherlock.d.mts",
-        "default": "./dist/adapters/cloudferro-sherlock.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cloudferro-sherlock.d.ts",
-        "default": "./dist/adapters/cloudferro-sherlock.js"
-      }
-    },
-    "./neuralwatt": {
-      "import": {
-        "types": "./dist/adapters/neuralwatt.d.mts",
-        "default": "./dist/adapters/neuralwatt.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/neuralwatt.d.ts",
-        "default": "./dist/adapters/neuralwatt.js"
-      }
-    },
-    "./nova": {
-      "import": {
-        "types": "./dist/adapters/nova.d.mts",
-        "default": "./dist/adapters/nova.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nova.d.ts",
-        "default": "./dist/adapters/nova.js"
-      }
-    },
-    "./azure": {
-      "import": {
-        "types": "./dist/adapters/azure.d.mts",
-        "default": "./dist/adapters/azure.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/azure.d.ts",
-        "default": "./dist/adapters/azure.js"
-      }
-    },
-    "./umans-ai-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/umans-ai-coding-plan.d.mts",
-        "default": "./dist/adapters/umans-ai-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/umans-ai-coding-plan.d.ts",
-        "default": "./dist/adapters/umans-ai-coding-plan.js"
-      }
-    },
-    "./rayline": {
-      "import": {
-        "types": "./dist/adapters/rayline.d.mts",
-        "default": "./dist/adapters/rayline.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/rayline.d.ts",
-        "default": "./dist/adapters/rayline.js"
-      }
-    },
-    "./modular": {
-      "import": {
-        "types": "./dist/adapters/modular.d.mts",
-        "default": "./dist/adapters/modular.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/modular.d.ts",
-        "default": "./dist/adapters/modular.js"
-      }
-    },
-    "./deepseek": {
-      "import": {
-        "types": "./dist/adapters/deepseek.d.mts",
-        "default": "./dist/adapters/deepseek.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/deepseek.d.ts",
-        "default": "./dist/adapters/deepseek.js"
-      }
-    },
-    "./opencode": {
-      "import": {
-        "types": "./dist/adapters/opencode.d.mts",
-        "default": "./dist/adapters/opencode.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/opencode.d.ts",
-        "default": "./dist/adapters/opencode.js"
-      }
-    },
-    "./munito-eu": {
-      "import": {
-        "types": "./dist/adapters/munito-eu.d.mts",
-        "default": "./dist/adapters/munito-eu.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/munito-eu.d.ts",
-        "default": "./dist/adapters/munito-eu.js"
-      }
-    },
-    "./lithosai": {
-      "import": {
-        "types": "./dist/adapters/lithosai.d.mts",
-        "default": "./dist/adapters/lithosai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/lithosai.d.ts",
-        "default": "./dist/adapters/lithosai.js"
-      }
-    },
-    "./sokkan": {
-      "import": {
-        "types": "./dist/adapters/sokkan.d.mts",
-        "default": "./dist/adapters/sokkan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sokkan.d.ts",
-        "default": "./dist/adapters/sokkan.js"
-      }
-    },
-    "./ebcloud": {
-      "import": {
-        "types": "./dist/adapters/ebcloud.d.mts",
-        "default": "./dist/adapters/ebcloud.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ebcloud.d.ts",
-        "default": "./dist/adapters/ebcloud.js"
-      }
-    },
-    "./ai21": {
-      "import": {
-        "types": "./dist/adapters/ai21.d.mts",
-        "default": "./dist/adapters/ai21.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ai21.d.ts",
-        "default": "./dist/adapters/ai21.js"
-      }
-    },
-    "./cloudcode": {
-      "import": {
-        "types": "./dist/adapters/cloudcode.d.mts",
-        "default": "./dist/adapters/cloudcode.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cloudcode.d.ts",
-        "default": "./dist/adapters/cloudcode.js"
-      }
-    },
-    "./synthetic": {
-      "import": {
-        "types": "./dist/adapters/synthetic.d.mts",
-        "default": "./dist/adapters/synthetic.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/synthetic.d.ts",
-        "default": "./dist/adapters/synthetic.js"
-      }
-    },
-    "./cloudflare-ai-gateway": {
-      "import": {
-        "types": "./dist/adapters/cloudflare-ai-gateway.d.mts",
-        "default": "./dist/adapters/cloudflare-ai-gateway.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cloudflare-ai-gateway.d.ts",
-        "default": "./dist/adapters/cloudflare-ai-gateway.js"
-      }
-    },
-    "./mistral": {
-      "import": {
-        "types": "./dist/adapters/mistral.d.mts",
-        "default": "./dist/adapters/mistral.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/mistral.d.ts",
-        "default": "./dist/adapters/mistral.js"
-      }
-    },
-    "./zro": {
-      "import": {
-        "types": "./dist/adapters/zro.d.mts",
-        "default": "./dist/adapters/zro.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zro.d.ts",
-        "default": "./dist/adapters/zro.js"
-      }
-    },
-    "./prime": {
-      "import": {
-        "types": "./dist/adapters/prime.d.mts",
-        "default": "./dist/adapters/prime.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/prime.d.ts",
-        "default": "./dist/adapters/prime.js"
-      }
-    },
-    "./cline-pass": {
-      "import": {
-        "types": "./dist/adapters/cline-pass.d.mts",
-        "default": "./dist/adapters/cline-pass.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/cline-pass.d.ts",
-        "default": "./dist/adapters/cline-pass.js"
-      }
-    },
-    "./lucidquery": {
-      "import": {
-        "types": "./dist/adapters/lucidquery.d.mts",
-        "default": "./dist/adapters/lucidquery.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/lucidquery.d.ts",
-        "default": "./dist/adapters/lucidquery.js"
-      }
-    },
-    "./thinkingmachines": {
-      "import": {
-        "types": "./dist/adapters/thinkingmachines.d.mts",
-        "default": "./dist/adapters/thinkingmachines.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/thinkingmachines.d.ts",
-        "default": "./dist/adapters/thinkingmachines.js"
-      }
-    },
-    "./perplexity": {
-      "import": {
-        "types": "./dist/adapters/perplexity.d.mts",
-        "default": "./dist/adapters/perplexity.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/perplexity.d.ts",
-        "default": "./dist/adapters/perplexity.js"
-      }
-    },
-    "./openai": {
-      "import": {
-        "types": "./dist/adapters/openai.d.mts",
-        "default": "./dist/adapters/openai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/openai.d.ts",
-        "default": "./dist/adapters/openai.js"
-      }
-    },
-    "./deepinfra": {
-      "import": {
-        "types": "./dist/adapters/deepinfra.d.mts",
-        "default": "./dist/adapters/deepinfra.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/deepinfra.d.ts",
-        "default": "./dist/adapters/deepinfra.js"
-      }
-    },
-    "./daoxe": {
-      "import": {
-        "types": "./dist/adapters/daoxe.d.mts",
-        "default": "./dist/adapters/daoxe.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/daoxe.d.ts",
-        "default": "./dist/adapters/daoxe.js"
-      }
-    },
-    "./vultr": {
-      "import": {
-        "types": "./dist/adapters/vultr.d.mts",
-        "default": "./dist/adapters/vultr.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/vultr.d.ts",
-        "default": "./dist/adapters/vultr.js"
-      }
-    },
-    "./minimax-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/minimax-coding-plan.d.mts",
-        "default": "./dist/adapters/minimax-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/minimax-coding-plan.d.ts",
-        "default": "./dist/adapters/minimax-coding-plan.js"
-      }
-    },
-    "./nvidia": {
-      "import": {
-        "types": "./dist/adapters/nvidia.d.mts",
-        "default": "./dist/adapters/nvidia.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nvidia.d.ts",
-        "default": "./dist/adapters/nvidia.js"
-      }
-    },
-    "./zeldoc": {
-      "import": {
-        "types": "./dist/adapters/zeldoc.d.mts",
-        "default": "./dist/adapters/zeldoc.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zeldoc.d.ts",
-        "default": "./dist/adapters/zeldoc.js"
-      }
-    },
-    "./gisoo": {
-      "import": {
-        "types": "./dist/adapters/gisoo.d.mts",
-        "default": "./dist/adapters/gisoo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/gisoo.d.ts",
-        "default": "./dist/adapters/gisoo.js"
-      }
-    },
-    "./siliconflow-cn": {
-      "import": {
-        "types": "./dist/adapters/siliconflow-cn.d.mts",
-        "default": "./dist/adapters/siliconflow-cn.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/siliconflow-cn.d.ts",
-        "default": "./dist/adapters/siliconflow-cn.js"
-      }
-    },
-    "./inference-coop": {
-      "import": {
-        "types": "./dist/adapters/inference-coop.d.mts",
-        "default": "./dist/adapters/inference-coop.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inference-coop.d.ts",
-        "default": "./dist/adapters/inference-coop.js"
-      }
-    },
-    "./wallaby": {
-      "import": {
-        "types": "./dist/adapters/wallaby.d.mts",
-        "default": "./dist/adapters/wallaby.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/wallaby.d.ts",
-        "default": "./dist/adapters/wallaby.js"
-      }
-    },
-    "./tensorx": {
-      "import": {
-        "types": "./dist/adapters/tensorx.d.mts",
-        "default": "./dist/adapters/tensorx.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tensorx.d.ts",
-        "default": "./dist/adapters/tensorx.js"
-      }
-    },
-    "./google": {
-      "import": {
-        "types": "./dist/adapters/google.d.mts",
-        "default": "./dist/adapters/google.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/google.d.ts",
-        "default": "./dist/adapters/google.js"
+        "types": "./dist/adapters/inception.d.ts",
+        "default": "./dist/adapters/inception.js"
       }
     },
     "./sandbase": {
@@ -2671,144 +2741,14 @@
         "default": "./dist/adapters/sandbase.js"
       }
     },
-    "./sarvam": {
+    "./kimi-code-plan-global": {
       "import": {
-        "types": "./dist/adapters/sarvam.d.mts",
-        "default": "./dist/adapters/sarvam.mjs"
+        "types": "./dist/adapters/kimi-code-plan-global.d.mts",
+        "default": "./dist/adapters/kimi-code-plan-global.mjs"
       },
       "require": {
-        "types": "./dist/adapters/sarvam.d.ts",
-        "default": "./dist/adapters/sarvam.js"
-      }
-    },
-    "./infer": {
-      "import": {
-        "types": "./dist/adapters/infer.d.mts",
-        "default": "./dist/adapters/infer.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/infer.d.ts",
-        "default": "./dist/adapters/infer.js"
-      }
-    },
-    "./liquid": {
-      "import": {
-        "types": "./dist/adapters/liquid.d.mts",
-        "default": "./dist/adapters/liquid.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/liquid.d.ts",
-        "default": "./dist/adapters/liquid.js"
-      }
-    },
-    "./fastrouter": {
-      "import": {
-        "types": "./dist/adapters/fastrouter.d.mts",
-        "default": "./dist/adapters/fastrouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/fastrouter.d.ts",
-        "default": "./dist/adapters/fastrouter.js"
-      }
-    },
-    "./therouter": {
-      "import": {
-        "types": "./dist/adapters/therouter.d.mts",
-        "default": "./dist/adapters/therouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/therouter.d.ts",
-        "default": "./dist/adapters/therouter.js"
-      }
-    },
-    "./xiaomi-token-plan-sgp": {
-      "import": {
-        "types": "./dist/adapters/xiaomi-token-plan-sgp.d.mts",
-        "default": "./dist/adapters/xiaomi-token-plan-sgp.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/xiaomi-token-plan-sgp.d.ts",
-        "default": "./dist/adapters/xiaomi-token-plan-sgp.js"
-      }
-    },
-    "./dinference": {
-      "import": {
-        "types": "./dist/adapters/dinference.d.mts",
-        "default": "./dist/adapters/dinference.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/dinference.d.ts",
-        "default": "./dist/adapters/dinference.js"
-      }
-    },
-    "./jalapeno": {
-      "import": {
-        "types": "./dist/adapters/jalapeno.d.mts",
-        "default": "./dist/adapters/jalapeno.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/jalapeno.d.ts",
-        "default": "./dist/adapters/jalapeno.js"
-      }
-    },
-    "./kosmik": {
-      "import": {
-        "types": "./dist/adapters/kosmik.d.mts",
-        "default": "./dist/adapters/kosmik.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kosmik.d.ts",
-        "default": "./dist/adapters/kosmik.js"
-      }
-    },
-    "./crossmodel": {
-      "import": {
-        "types": "./dist/adapters/crossmodel.d.mts",
-        "default": "./dist/adapters/crossmodel.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/crossmodel.d.ts",
-        "default": "./dist/adapters/crossmodel.js"
-      }
-    },
-    "./kuae-cloud-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/kuae-cloud-coding-plan.d.mts",
-        "default": "./dist/adapters/kuae-cloud-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kuae-cloud-coding-plan.d.ts",
-        "default": "./dist/adapters/kuae-cloud-coding-plan.js"
-      }
-    },
-    "./abliteratedllm": {
-      "import": {
-        "types": "./dist/adapters/abliteratedllm.d.mts",
-        "default": "./dist/adapters/abliteratedllm.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/abliteratedllm.d.ts",
-        "default": "./dist/adapters/abliteratedllm.js"
-      }
-    },
-    "./siliconflow": {
-      "import": {
-        "types": "./dist/adapters/siliconflow.d.mts",
-        "default": "./dist/adapters/siliconflow.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/siliconflow.d.ts",
-        "default": "./dist/adapters/siliconflow.js"
-      }
-    },
-    "./confidential-ai": {
-      "import": {
-        "types": "./dist/adapters/confidential-ai.d.mts",
-        "default": "./dist/adapters/confidential-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/confidential-ai.d.ts",
-        "default": "./dist/adapters/confidential-ai.js"
+        "types": "./dist/adapters/kimi-code-plan-global.d.ts",
+        "default": "./dist/adapters/kimi-code-plan-global.js"
       }
     },
     "./apiko": {
@@ -2821,344 +2761,134 @@
         "default": "./dist/adapters/apiko.js"
       }
     },
-    "./poolside": {
+    "./anthropic": {
       "import": {
-        "types": "./dist/adapters/poolside.d.mts",
-        "default": "./dist/adapters/poolside.mjs"
+        "types": "./dist/adapters/anthropic.d.mts",
+        "default": "./dist/adapters/anthropic.mjs"
       },
       "require": {
-        "types": "./dist/adapters/poolside.d.ts",
-        "default": "./dist/adapters/poolside.js"
+        "types": "./dist/adapters/anthropic.d.ts",
+        "default": "./dist/adapters/anthropic.js"
       }
     },
-    "./bothub": {
+    "./inferris": {
       "import": {
-        "types": "./dist/adapters/bothub.d.mts",
-        "default": "./dist/adapters/bothub.mjs"
+        "types": "./dist/adapters/inferris.d.mts",
+        "default": "./dist/adapters/inferris.mjs"
       },
       "require": {
-        "types": "./dist/adapters/bothub.d.ts",
-        "default": "./dist/adapters/bothub.js"
+        "types": "./dist/adapters/inferris.d.ts",
+        "default": "./dist/adapters/inferris.js"
       }
     },
-    "./alibaba": {
+    "./302ai": {
       "import": {
-        "types": "./dist/adapters/alibaba.d.mts",
-        "default": "./dist/adapters/alibaba.mjs"
+        "types": "./dist/adapters/302ai.d.mts",
+        "default": "./dist/adapters/302ai.mjs"
       },
       "require": {
-        "types": "./dist/adapters/alibaba.d.ts",
-        "default": "./dist/adapters/alibaba.js"
+        "types": "./dist/adapters/302ai.d.ts",
+        "default": "./dist/adapters/302ai.js"
       }
     },
-    "./lynkr": {
+    "./volcengine": {
       "import": {
-        "types": "./dist/adapters/lynkr.d.mts",
-        "default": "./dist/adapters/lynkr.mjs"
+        "types": "./dist/adapters/volcengine.d.mts",
+        "default": "./dist/adapters/volcengine.mjs"
       },
       "require": {
-        "types": "./dist/adapters/lynkr.d.ts",
-        "default": "./dist/adapters/lynkr.js"
+        "types": "./dist/adapters/volcengine.d.ts",
+        "default": "./dist/adapters/volcengine.js"
       }
     },
-    "./github-copilot": {
+    "./outerlabs": {
       "import": {
-        "types": "./dist/adapters/github-copilot.d.mts",
-        "default": "./dist/adapters/github-copilot.mjs"
+        "types": "./dist/adapters/outerlabs.d.mts",
+        "default": "./dist/adapters/outerlabs.mjs"
       },
       "require": {
-        "types": "./dist/adapters/github-copilot.d.ts",
-        "default": "./dist/adapters/github-copilot.js"
+        "types": "./dist/adapters/outerlabs.d.ts",
+        "default": "./dist/adapters/outerlabs.js"
       }
     },
-    "./fireworks-ai": {
+    "./engy": {
       "import": {
-        "types": "./dist/adapters/fireworks-ai.d.mts",
-        "default": "./dist/adapters/fireworks-ai.mjs"
+        "types": "./dist/adapters/engy.d.mts",
+        "default": "./dist/adapters/engy.mjs"
       },
       "require": {
-        "types": "./dist/adapters/fireworks-ai.d.ts",
-        "default": "./dist/adapters/fireworks-ai.js"
+        "types": "./dist/adapters/engy.d.ts",
+        "default": "./dist/adapters/engy.js"
       }
     },
-    "./bailing": {
+    "./frogbot": {
       "import": {
-        "types": "./dist/adapters/bailing.d.mts",
-        "default": "./dist/adapters/bailing.mjs"
+        "types": "./dist/adapters/frogbot.d.mts",
+        "default": "./dist/adapters/frogbot.mjs"
       },
       "require": {
-        "types": "./dist/adapters/bailing.d.ts",
-        "default": "./dist/adapters/bailing.js"
+        "types": "./dist/adapters/frogbot.d.ts",
+        "default": "./dist/adapters/frogbot.js"
       }
     },
-    "./teamorouter": {
+    "./perplexity-agent": {
       "import": {
-        "types": "./dist/adapters/teamorouter.d.mts",
-        "default": "./dist/adapters/teamorouter.mjs"
+        "types": "./dist/adapters/perplexity-agent.d.mts",
+        "default": "./dist/adapters/perplexity-agent.mjs"
       },
       "require": {
-        "types": "./dist/adapters/teamorouter.d.ts",
-        "default": "./dist/adapters/teamorouter.js"
+        "types": "./dist/adapters/perplexity-agent.d.ts",
+        "default": "./dist/adapters/perplexity-agent.js"
       }
     },
-    "./paraloncloud": {
+    "./meragpt": {
       "import": {
-        "types": "./dist/adapters/paraloncloud.d.mts",
-        "default": "./dist/adapters/paraloncloud.mjs"
+        "types": "./dist/adapters/meragpt.d.mts",
+        "default": "./dist/adapters/meragpt.mjs"
       },
       "require": {
-        "types": "./dist/adapters/paraloncloud.d.ts",
-        "default": "./dist/adapters/paraloncloud.js"
+        "types": "./dist/adapters/meragpt.d.ts",
+        "default": "./dist/adapters/meragpt.js"
       }
     },
-    "./volcengine-coding-plan": {
+    "./inference-coop": {
       "import": {
-        "types": "./dist/adapters/volcengine-coding-plan.d.mts",
-        "default": "./dist/adapters/volcengine-coding-plan.mjs"
+        "types": "./dist/adapters/inference-coop.d.mts",
+        "default": "./dist/adapters/inference-coop.mjs"
       },
       "require": {
-        "types": "./dist/adapters/volcengine-coding-plan.d.ts",
-        "default": "./dist/adapters/volcengine-coding-plan.js"
+        "types": "./dist/adapters/inference-coop.d.ts",
+        "default": "./dist/adapters/inference-coop.js"
       }
     },
-    "./superbot-gg": {
+    "./cloudferro-sherlock": {
       "import": {
-        "types": "./dist/adapters/superbot-gg.d.mts",
-        "default": "./dist/adapters/superbot-gg.mjs"
+        "types": "./dist/adapters/cloudferro-sherlock.d.mts",
+        "default": "./dist/adapters/cloudferro-sherlock.mjs"
       },
       "require": {
-        "types": "./dist/adapters/superbot-gg.d.ts",
-        "default": "./dist/adapters/superbot-gg.js"
+        "types": "./dist/adapters/cloudferro-sherlock.d.ts",
+        "default": "./dist/adapters/cloudferro-sherlock.js"
       }
     },
-    "./tokenwatt": {
+    "./xiaomi": {
       "import": {
-        "types": "./dist/adapters/tokenwatt.d.mts",
-        "default": "./dist/adapters/tokenwatt.mjs"
+        "types": "./dist/adapters/xiaomi.d.mts",
+        "default": "./dist/adapters/xiaomi.mjs"
       },
       "require": {
-        "types": "./dist/adapters/tokenwatt.d.ts",
-        "default": "./dist/adapters/tokenwatt.js"
+        "types": "./dist/adapters/xiaomi.d.ts",
+        "default": "./dist/adapters/xiaomi.js"
       }
     },
-    "./azure-cognitive-services": {
+    "./frequency": {
       "import": {
-        "types": "./dist/adapters/azure-cognitive-services.d.mts",
-        "default": "./dist/adapters/azure-cognitive-services.mjs"
+        "types": "./dist/adapters/frequency.d.mts",
+        "default": "./dist/adapters/frequency.mjs"
       },
       "require": {
-        "types": "./dist/adapters/azure-cognitive-services.d.ts",
-        "default": "./dist/adapters/azure-cognitive-services.js"
-      }
-    },
-    "./above": {
-      "import": {
-        "types": "./dist/adapters/above.d.mts",
-        "default": "./dist/adapters/above.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/above.d.ts",
-        "default": "./dist/adapters/above.js"
-      }
-    },
-    "./modelscope": {
-      "import": {
-        "types": "./dist/adapters/modelscope.d.mts",
-        "default": "./dist/adapters/modelscope.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/modelscope.d.ts",
-        "default": "./dist/adapters/modelscope.js"
-      }
-    },
-    "./zai-coding-plan": {
-      "import": {
-        "types": "./dist/adapters/zai-coding-plan.d.mts",
-        "default": "./dist/adapters/zai-coding-plan.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zai-coding-plan.d.ts",
-        "default": "./dist/adapters/zai-coding-plan.js"
-      }
-    },
-    "./unorouter": {
-      "import": {
-        "types": "./dist/adapters/unorouter.d.mts",
-        "default": "./dist/adapters/unorouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/unorouter.d.ts",
-        "default": "./dist/adapters/unorouter.js"
-      }
-    },
-    "./moonshotai": {
-      "import": {
-        "types": "./dist/adapters/moonshotai.d.mts",
-        "default": "./dist/adapters/moonshotai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/moonshotai.d.ts",
-        "default": "./dist/adapters/moonshotai.js"
-      }
-    },
-    "./orcarouter": {
-      "import": {
-        "types": "./dist/adapters/orcarouter.d.mts",
-        "default": "./dist/adapters/orcarouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/orcarouter.d.ts",
-        "default": "./dist/adapters/orcarouter.js"
-      }
-    },
-    "./llmtr": {
-      "import": {
-        "types": "./dist/adapters/llmtr.d.mts",
-        "default": "./dist/adapters/llmtr.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/llmtr.d.ts",
-        "default": "./dist/adapters/llmtr.js"
-      }
-    },
-    "./stepfun-ai": {
-      "import": {
-        "types": "./dist/adapters/stepfun-ai.d.mts",
-        "default": "./dist/adapters/stepfun-ai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/stepfun-ai.d.ts",
-        "default": "./dist/adapters/stepfun-ai.js"
-      }
-    },
-    "./zai": {
-      "import": {
-        "types": "./dist/adapters/zai.d.mts",
-        "default": "./dist/adapters/zai.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/zai.d.ts",
-        "default": "./dist/adapters/zai.js"
-      }
-    },
-    "./echo": {
-      "import": {
-        "types": "./dist/adapters/echo.d.mts",
-        "default": "./dist/adapters/echo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/echo.d.ts",
-        "default": "./dist/adapters/echo.js"
-      }
-    },
-    "./nano-gpt": {
-      "import": {
-        "types": "./dist/adapters/nano-gpt.d.mts",
-        "default": "./dist/adapters/nano-gpt.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/nano-gpt.d.ts",
-        "default": "./dist/adapters/nano-gpt.js"
-      }
-    },
-    "./sambanova": {
-      "import": {
-        "types": "./dist/adapters/sambanova.d.mts",
-        "default": "./dist/adapters/sambanova.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/sambanova.d.ts",
-        "default": "./dist/adapters/sambanova.js"
-      }
-    },
-    "./vispark": {
-      "import": {
-        "types": "./dist/adapters/vispark.d.mts",
-        "default": "./dist/adapters/vispark.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/vispark.d.ts",
-        "default": "./dist/adapters/vispark.js"
-      }
-    },
-    "./anonrouter": {
-      "import": {
-        "types": "./dist/adapters/anonrouter.d.mts",
-        "default": "./dist/adapters/anonrouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/anonrouter.d.ts",
-        "default": "./dist/adapters/anonrouter.js"
-      }
-    },
-    "./korouter": {
-      "import": {
-        "types": "./dist/adapters/korouter.d.mts",
-        "default": "./dist/adapters/korouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/korouter.d.ts",
-        "default": "./dist/adapters/korouter.js"
-      }
-    },
-    "./stepping-stone": {
-      "import": {
-        "types": "./dist/adapters/stepping-stone.d.mts",
-        "default": "./dist/adapters/stepping-stone.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/stepping-stone.d.ts",
-        "default": "./dist/adapters/stepping-stone.js"
-      }
-    },
-    "./ainetcafe": {
-      "import": {
-        "types": "./dist/adapters/ainetcafe.d.mts",
-        "default": "./dist/adapters/ainetcafe.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/ainetcafe.d.ts",
-        "default": "./dist/adapters/ainetcafe.js"
-      }
-    },
-    "./inceptron": {
-      "import": {
-        "types": "./dist/adapters/inceptron.d.mts",
-        "default": "./dist/adapters/inceptron.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/inceptron.d.ts",
-        "default": "./dist/adapters/inceptron.js"
-      }
-    },
-    "./tokenrouter": {
-      "import": {
-        "types": "./dist/adapters/tokenrouter.d.mts",
-        "default": "./dist/adapters/tokenrouter.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/tokenrouter.d.ts",
-        "default": "./dist/adapters/tokenrouter.js"
-      }
-    },
-    "./berget": {
-      "import": {
-        "types": "./dist/adapters/berget.d.mts",
-        "default": "./dist/adapters/berget.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/berget.d.ts",
-        "default": "./dist/adapters/berget.js"
-      }
-    },
-    "./kilo": {
-      "import": {
-        "types": "./dist/adapters/kilo.d.mts",
-        "default": "./dist/adapters/kilo.mjs"
-      },
-      "require": {
-        "types": "./dist/adapters/kilo.d.ts",
-        "default": "./dist/adapters/kilo.js"
+        "types": "./dist/adapters/frequency.d.ts",
+        "default": "./dist/adapters/frequency.js"
       }
     },
     "./stepfun": {
@@ -3171,14 +2901,254 @@
         "default": "./dist/adapters/stepfun.js"
       }
     },
-    "./hetzner": {
+    "./crusoe": {
       "import": {
-        "types": "./dist/adapters/hetzner.d.mts",
-        "default": "./dist/adapters/hetzner.mjs"
+        "types": "./dist/adapters/crusoe.d.mts",
+        "default": "./dist/adapters/crusoe.mjs"
       },
       "require": {
-        "types": "./dist/adapters/hetzner.d.ts",
-        "default": "./dist/adapters/hetzner.js"
+        "types": "./dist/adapters/crusoe.d.ts",
+        "default": "./dist/adapters/crusoe.js"
+      }
+    },
+    "./atomic-chat": {
+      "import": {
+        "types": "./dist/adapters/atomic-chat.d.mts",
+        "default": "./dist/adapters/atomic-chat.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/atomic-chat.d.ts",
+        "default": "./dist/adapters/atomic-chat.js"
+      }
+    },
+    "./stepping-stone": {
+      "import": {
+        "types": "./dist/adapters/stepping-stone.d.mts",
+        "default": "./dist/adapters/stepping-stone.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/stepping-stone.d.ts",
+        "default": "./dist/adapters/stepping-stone.js"
+      }
+    },
+    "./sagg": {
+      "import": {
+        "types": "./dist/adapters/sagg.d.mts",
+        "default": "./dist/adapters/sagg.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sagg.d.ts",
+        "default": "./dist/adapters/sagg.js"
+      }
+    },
+    "./reflection": {
+      "import": {
+        "types": "./dist/adapters/reflection.d.mts",
+        "default": "./dist/adapters/reflection.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/reflection.d.ts",
+        "default": "./dist/adapters/reflection.js"
+      }
+    },
+    "./vispark": {
+      "import": {
+        "types": "./dist/adapters/vispark.d.mts",
+        "default": "./dist/adapters/vispark.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/vispark.d.ts",
+        "default": "./dist/adapters/vispark.js"
+      }
+    },
+    "./ofox": {
+      "import": {
+        "types": "./dist/adapters/ofox.d.mts",
+        "default": "./dist/adapters/ofox.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/ofox.d.ts",
+        "default": "./dist/adapters/ofox.js"
+      }
+    },
+    "./cline-pass": {
+      "import": {
+        "types": "./dist/adapters/cline-pass.d.mts",
+        "default": "./dist/adapters/cline-pass.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cline-pass.d.ts",
+        "default": "./dist/adapters/cline-pass.js"
+      }
+    },
+    "./nova": {
+      "import": {
+        "types": "./dist/adapters/nova.d.mts",
+        "default": "./dist/adapters/nova.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/nova.d.ts",
+        "default": "./dist/adapters/nova.js"
+      }
+    },
+    "./agnes": {
+      "import": {
+        "types": "./dist/adapters/agnes.d.mts",
+        "default": "./dist/adapters/agnes.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/agnes.d.ts",
+        "default": "./dist/adapters/agnes.js"
+      }
+    },
+    "./zro": {
+      "import": {
+        "types": "./dist/adapters/zro.d.mts",
+        "default": "./dist/adapters/zro.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/zro.d.ts",
+        "default": "./dist/adapters/zro.js"
+      }
+    },
+    "./snowflake-cortex": {
+      "import": {
+        "types": "./dist/adapters/snowflake-cortex.d.mts",
+        "default": "./dist/adapters/snowflake-cortex.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/snowflake-cortex.d.ts",
+        "default": "./dist/adapters/snowflake-cortex.js"
+      }
+    },
+    "./paraloncloud": {
+      "import": {
+        "types": "./dist/adapters/paraloncloud.d.mts",
+        "default": "./dist/adapters/paraloncloud.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/paraloncloud.d.ts",
+        "default": "./dist/adapters/paraloncloud.js"
+      }
+    },
+    "./cortecs": {
+      "import": {
+        "types": "./dist/adapters/cortecs.d.mts",
+        "default": "./dist/adapters/cortecs.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/cortecs.d.ts",
+        "default": "./dist/adapters/cortecs.js"
+      }
+    },
+    "./digitalocean": {
+      "import": {
+        "types": "./dist/adapters/digitalocean.d.mts",
+        "default": "./dist/adapters/digitalocean.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/digitalocean.d.ts",
+        "default": "./dist/adapters/digitalocean.js"
+      }
+    },
+    "./deepseek": {
+      "import": {
+        "types": "./dist/adapters/deepseek.d.mts",
+        "default": "./dist/adapters/deepseek.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/deepseek.d.ts",
+        "default": "./dist/adapters/deepseek.js"
+      }
+    },
+    "./echo": {
+      "import": {
+        "types": "./dist/adapters/echo.d.mts",
+        "default": "./dist/adapters/echo.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/echo.d.ts",
+        "default": "./dist/adapters/echo.js"
+      }
+    },
+    "./upstage": {
+      "import": {
+        "types": "./dist/adapters/upstage.d.mts",
+        "default": "./dist/adapters/upstage.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/upstage.d.ts",
+        "default": "./dist/adapters/upstage.js"
+      }
+    },
+    "./hpc-ai": {
+      "import": {
+        "types": "./dist/adapters/hpc-ai.d.mts",
+        "default": "./dist/adapters/hpc-ai.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/hpc-ai.d.ts",
+        "default": "./dist/adapters/hpc-ai.js"
+      }
+    },
+    "./tensorx": {
+      "import": {
+        "types": "./dist/adapters/tensorx.d.mts",
+        "default": "./dist/adapters/tensorx.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tensorx.d.ts",
+        "default": "./dist/adapters/tensorx.js"
+      }
+    },
+    "./neon": {
+      "import": {
+        "types": "./dist/adapters/neon.d.mts",
+        "default": "./dist/adapters/neon.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/neon.d.ts",
+        "default": "./dist/adapters/neon.js"
+      }
+    },
+    "./subconscious": {
+      "import": {
+        "types": "./dist/adapters/subconscious.d.mts",
+        "default": "./dist/adapters/subconscious.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/subconscious.d.ts",
+        "default": "./dist/adapters/subconscious.js"
+      }
+    },
+    "./sap-ai-core": {
+      "import": {
+        "types": "./dist/adapters/sap-ai-core.d.mts",
+        "default": "./dist/adapters/sap-ai-core.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/sap-ai-core.d.ts",
+        "default": "./dist/adapters/sap-ai-core.js"
+      }
+    },
+    "./tencent-tokenhub": {
+      "import": {
+        "types": "./dist/adapters/tencent-tokenhub.d.mts",
+        "default": "./dist/adapters/tencent-tokenhub.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/tencent-tokenhub.d.ts",
+        "default": "./dist/adapters/tencent-tokenhub.js"
+      }
+    },
+    "./berget": {
+      "import": {
+        "types": "./dist/adapters/berget.d.mts",
+        "default": "./dist/adapters/berget.mjs"
+      },
+      "require": {
+        "types": "./dist/adapters/berget.d.ts",
+        "default": "./dist/adapters/berget.js"
       }
     }
   },
