@@ -6,7 +6,7 @@
 Pricing data for AI models, typed and kept up to date daily from [models.dev](https://models.dev).
 
 <!-- STATS:START -->
-**314 providers · 9459 models · Updated 2026-12-07**
+**316 providers · 9585 models · Updated 2026-12-08**
 <!-- STATS:END -->
 
 ## Installation
@@ -125,320 +125,322 @@ filterModels({
 <!-- PROVIDERS:START -->
 | Provider | ID |
 |---|---|
-| OpenReason | `openreason` |
-| Outer Labs | `outerlabs` |
-| Klavo AI | `klavo` |
-| Inference APIs | `inferenceapis` |
-| TokenLab | `tokenlab` |
-| Ollama Cloud | `ollama-cloud` |
-| JoinGonka | `joingonka` |
-| Atomic Chat | `atomic-chat` |
-| DaoXE | `daoxe` |
+| OrcaRouter | `orcarouter` |
+| LMStudio | `lmstudio` |
 | Verda | `verda` |
-| UncensuredAI | `uncensuredai` |
-| Kosmik Compute | `kosmik` |
-| Bee by HEOSSI | `bee` |
-| Doubleword | `doubleword` |
-| Inference Cooperative | `inference-coop` |
-| GraphN | `graphn` |
-| Auriko | `auriko` |
-| Lyceum | `lyceum` |
-| RunInfra | `runinfra` |
-| Rayline | `rayline` |
-| UnoRouter | `unorouter` |
-| Azure | `azure` |
-| GMI Cloud | `gmicloud` |
-| TokenWatt | `tokenwatt` |
-| OpenCode Go | `opencode-go` |
-| RuAPI | `ruapi` |
-| cheapllm.shop | `cheapllm` |
-| LithosAI | `lithosai` |
+| Berget.AI | `berget` |
+| Zro | `zro` |
+| SiliconFlow (China) | `siliconflow-cn` |
+| Vispark | `vispark` |
+| Kitani | `kitani` |
+| Crusoe | `crusoe` |
+| QVAC | `qvac` |
+| SubQ | `subq` |
+| SAGG | `sagg` |
+| OVHcloud AI Endpoints | `ovhcloud` |
+| AI-ROUTER | `ai-router` |
+| Inference APIs | `inferenceapis` |
 | Regolo AI | `regolo-ai` |
-| FreeModel | `freemodel` |
-| Alibaba Token Plan (China) | `alibaba-token-plan-cn` |
-| OpenRouter | `openrouter` |
+| Volcengine Ark | `volcengine` |
+| Kimchi Inference | `kimchi` |
+| Unrestricted | `unrestricted` |
+| Refuseless | `refuseless` |
+| Doubleword | `doubleword` |
+| Cortecs | `cortecs` |
 | Umans AI | `umans-ai` |
-| Prime Inference | `prime` |
-| superbot | `superbot-gg` |
-| ClinePass | `cline-pass` |
-| Echo | `echo` |
-| Arcee | `arcee` |
-| Kimi For Coding (kimi.com) | `kimi-code-plan-cn` |
-| Impossibl | `impossibl` |
-| Morph | `morph` |
-| Hubris | `hubris` |
-| SaladCloud AI Gateway | `salad-cloud` |
-| Snowflake Cortex | `snowflake-cortex` |
-| Upstage | `upstage` |
-| Augure | `augure` |
-| Alibaba (China) | `alibaba-cn` |
-| Azure Cognitive Services | `azure-cognitive-services` |
+| DInference | `dinference` |
+| Adaption | `adaption` |
+| Kunavo | `kunavo` |
+| Atomic Chat | `atomic-chat` |
+| Inception | `inception` |
+| Meganova | `meganova` |
+| Ofox | `ofox` |
+| HUMAIN | `humain` |
+| Venice AI | `venice` |
 | SambaNova | `sambanova` |
-| 302.AI | `302ai` |
-| stepping stone AG | `stepping-stone` |
-| ParalonCloud | `paraloncloud` |
+| GraphN | `graphn` |
+| SandBase | `sandbase` |
+| Gnani AI | `gnani` |
+| Nodecode | `nodecode` |
 | TheRouter | `therouter` |
-| Standard Compute | `standardcompute` |
-| Vertex (Anthropic) | `google-vertex-anthropic` |
-| ProxyStacks Relay | `proxystacks` |
-| Munito AI (EU) | `munito-eu` |
+| Phase Router | `phase` |
+| APIKO | `apiko` |
+| Z.AI Coding Plan | `zai-coding-plan` |
+| Moneo | `moneo` |
+| Zhipu AI | `zhipuai` |
+| DigitalOcean | `digitalocean` |
+| Poe | `poe` |
+| FreeModel | `freemodel` |
+| TokenWatt | `tokenwatt` |
+| Sakana AI | `sakana` |
+| SayGM | `saygm` |
+| Merge Gateway | `merge-gateway` |
+| Perplexity | `perplexity` |
+| AIGROW | `aigrow` |
+| FastRouter | `fastrouter` |
+| Modelis | `modelis` |
+| Chutes | `chutes` |
+| Fireworks AI | `fireworks-ai` |
+| Klavo AI | `klavo` |
+| AKI.IO | `aki-io` |
 | Meta | `meta` |
+| HPC-AI | `hpc-ai` |
+| MiniMax Token Plan (minimax.cn) | `minimax-cn-coding-plan` |
+| ParalonCloud | `paraloncloud` |
+| Aixy | `aixy` |
+| Neon | `neon` |
+| LongCat | `longcat` |
+| Fortytwo | `fortytwo` |
+| Modal | `modal` |
+| Bailing | `bailing` |
+| Infer by Flow7 | `infer` |
+| Moonshot AI (China) | `moonshotai-cn` |
+| TensorX | `tensorx` |
+| EBCloud | `ebcloud` |
+| QiHang | `qihang-ai` |
+| UplinkSwitch | `uplinkswitch` |
+| Mixlayer | `mixlayer` |
+| TokenRouter | `tokenrouter` |
+| Pendra | `pendra` |
+| Alibaba Token Plan | `alibaba-token-plan` |
+| CloudFerro Sherlock | `cloudferro-sherlock` |
+| Amazon Bedrock | `amazon-bedrock` |
+| routing.run | `routing-run` |
+| DaoXE | `daoxe` |
+| Tencent Token Plan | `tencent-token-plan` |
+| Xiaomi Token Plan (Europe) | `xiaomi-token-plan-ams` |
+| Alibaba (China) | `alibaba-cn` |
+| Frequency | `frequency` |
+| Concentrate | `concentrate` |
+| ZenMux | `zenmux` |
+| StepFun (Global) | `stepfun-ai` |
+| GitLab Duo | `gitlab` |
+| PrimaLabs | `primalabs` |
+| IO.NET | `io-net` |
+| Infomaniak | `infomaniak` |
+| Standard Compute | `standardcompute` |
+| stepping stone AG | `stepping-stone` |
+| Auriko | `auriko` |
+| Boundless | `boundless` |
+| Databricks | `databricks` |
+| OCI Generative AI | `oci` |
+| Outer Labs | `outerlabs` |
+| Adzuki AI | `adzuki` |
+| watsonx.ai | `watsonx` |
+| Phala | `phala` |
+| Wafer | `wafer.ai` |
+| Hopper | `hopper` |
+| Qiniu | `qiniu-ai` |
+| Alibaba Coding Plan | `alibaba-coding-plan` |
+| IteraCompute | `iteracompute` |
+| Melious | `melious` |
+| TokenLab | `tokenlab` |
+| Nova | `nova` |
+| OpenCode | `opencode` |
+| SAP AI Core | `sap-ai-core` |
+| Rayline | `rayline` |
+| meraGPT | `meragpt` |
+| OpenCode Go | `opencode-go` |
+| Ezkielyna | `ezkielyna` |
+| Together AI | `togetherai` |
+| ai& | `aiand` |
+| Inference Cooperative | `inference-coop` |
+| Watt Cloud | `watt` |
+| Autarcho | `autarcho` |
+| DotHoosh | `dothoosh` |
+| xxapi | `xxapi` |
+| Xiaomi Token Plan (China) | `xiaomi-token-plan-cn` |
+| GitHub Copilot | `github-copilot` |
+| Jalapeno Cloud | `jalapeno` |
+| Infersia | `infersia` |
+| Cloudflare Workers AI | `cloudflare-workers-ai` |
+| Echo | `echo` |
+| cheapaimodel | `cheapaimodel` |
+| Morph | `morph` |
+| Snowflake Cortex | `snowflake-cortex` |
+| CloudCode.ONE | `cloudcode` |
+| Architect Inference | `liquid` |
+| Augure | `augure` |
+| OpenRouter | `openrouter` |
+| Pioneer | `pioneer` |
+| Isoquant | `isoquant` |
+| NEAR AI Cloud | `nearai` |
+| SparrowCodes | `sparrowcodes` |
+| Pareto by Unbiased | `unbiased` |
+| Xiaomi | `xiaomi` |
+| Helicone | `helicone` |
+| Tinfoil | `tinfoil` |
+| Zhipu AI Coding Plan | `zhipuai-coding-plan` |
+| Gisoo | `gisoo` |
+| superbot | `superbot-gg` |
+| engy | `engy` |
+| Sarvam AI | `sarvam` |
+| CrossModel | `crossmodel` |
+| FrogBot | `frogbot` |
+| CommandCode | `commandcode` |
+| Agnes AI | `agnes` |
+| Mistral | `mistral` |
+| Cloudflare AI Gateway | `cloudflare-ai-gateway` |
+| MiniMax Token Plan (minimax.io) | `minimax-coding-plan` |
+| AI Power Grid | `aipg` |
+| LucidQuery | `lucidquery` |
+| MiniMax (minimax.cn) | `minimax-cn` |
+| Ollama Cloud | `ollama-cloud` |
+| Bumo Router | `bumo` |
+| EmpirioLabs AI | `empiriolabs` |
+| Opper | `opper` |
+| Google | `google` |
+| Hugging Face | `huggingface` |
+| klokintegration.se | `klokintegration` |
+| Lyceum | `lyceum` |
+| Thinking Machines | `thinkingmachines` |
+| TeamoRouter | `teamorouter` |
+| 50X | `fiftyx` |
+| Z.AI | `zai` |
+| JoinGonka | `joingonka` |
+| Obscurify.ai | `obscurify` |
+| DevPass (LLM Gateway) | `llmgateway` |
+| GMI Cloud | `gmicloud` |
 | Synthorai | `synthorai` |
+| Subconscious | `subconscious` |
+| Prime Inference | `prime` |
+| Abacus | `abacus` |
+| Kimi For Coding (kimi.ai) | `kimi-code-plan-global` |
+| SenseNova (China) | `sensenova` |
+| CoreWeave | `wandb` |
+| Tencent TokenHub | `tencent-tokenhub` |
+| AnonRouter | `anonrouter` |
+| AIHubMix | `aihubmix` |
+| Bee by HEOSSI | `bee` |
+| Token Harbor | `tokenharbor` |
+| Jiekou.AI | `jiekou` |
+| Modular | `modular` |
+| Anthropic | `anthropic` |
+| above.dev | `above` |
+| Vertex (Anthropic) | `google-vertex-anthropic` |
+| Upstage | `upstage` |
+| Deep Infra | `deepinfra` |
+| Logits | `logits` |
+| Vancine | `vancine` |
+| Pareto Inference | `pareto` |
+| KUAE Cloud Coding Plan | `kuae-cloud-coding-plan` |
+| Mallard AI | `mallard` |
+| Vercel AI Gateway | `vercel` |
+| Inceptron | `inceptron` |
+| Friendli | `friendli` |
+| Umans AI Coding Plan | `umans-ai-coding-plan` |
+| Tokenify | `tokenify` |
+| LithosAI | `lithosai` |
+| Xpersona | `xpersona` |
+| Zeldoc | `zeldoc` |
+| ModelScope | `modelscope` |
+| NanoGPT | `nano-gpt` |
+| ClinePass | `cline-pass` |
+| Arcee | `arcee` |
+| evroc | `evroc` |
+| Lynkr | `lynkr` |
+| SOKKAN Router | `sokkan` |
+| Cohere | `cohere` |
+| Tencent Coding Plan (China) | `tencent-coding-plan` |
+| Entrim | `entrim` |
+| OpenAI | `openai` |
+| Wally | `wally` |
+| ProxyStacks Relay | `proxystacks` |
+| AMD Token Factory (China) | `amd` |
+| Perplexity Agent | `perplexity-agent` |
+| Munito AI (EU) | `munito-eu` |
+| Moark | `moark` |
+| Kosmik Compute | `kosmik` |
+| ZeroGPU | `zerogpu` |
+| Alibaba Coding Plan (China) | `alibaba-coding-plan-cn` |
+| Powerspring | `powerspring` |
+| Runcrate | `runcrate` |
+| Poolside | `poolside` |
+| UnoRouter | `unorouter` |
+| SaladCloud AI Gateway | `salad-cloud` |
 | LLMTR | `llmtr` |
+| Inferris | `inferris` |
+| StepFun (China) | `stepfun` |
+| BytePlus ModelArk | `byteplus` |
+| Confidential AI | `confidential-ai` |
+| SCX.ai | `scx-ai` |
+| DeepSeek | `deepseek` |
+| Novita AI | `novita-ai` |
+| Wallaby | `wallaby` |
+| Impossibl | `impossibl` |
+| NeoSmith | `neosmith` |
+| Requesty | `requesty` |
+| Oathbreaker AI | `oathbreaker` |
+| Charm Hyper | `hyper` |
+| Eden AI | `edenai` |
+| Privatemode | `privatemode-ai` |
+| Vivgrid | `vivgrid` |
+| SCNet Token Plan | `scnet-token-plan` |
+| Teapot Router | `teapot-router` |
+| Kilo Gateway | `kilo` |
+| CoralBricks | `coralbricks` |
+| Groq | `groq` |
+| Neuralwatt | `neuralwatt` |
+| 302.AI | `302ai` |
+| JZSTOKEN | `jzstoken` |
+| submodel | `submodel` |
+| Vertex | `google-vertex` |
+| CheapestToken | `cheapest-token` |
+| STACKIT | `stackit` |
+| Volcengine Ark Coding Plan | `volcengine-coding-plan` |
+| Nebius Token Factory | `nebius` |
+| cheapllm.shop | `cheapllm` |
+| Hubris | `hubris` |
+| LLM Gateway | `llmgateway-providers` |
+| TokenGo | `tokengo` |
+| Keln | `keln` |
+| OpenReason | `openreason` |
+| Alibaba | `alibaba` |
 | Moonshot AI | `moonshotai` |
 | Huawei Cloud MAAS | `huawei-maas` |
-| CoreWeave | `wandb` |
-| BytePlus ModelArk | `byteplus` |
-| Vispark | `vispark` |
-| TeamoRouter | `teamorouter` |
-| Pioneer | `pioneer` |
-| routing.run | `routing-run` |
-| Xiaomi | `xiaomi` |
-| watsonx.ai | `watsonx` |
-| FastRouter | `fastrouter` |
-| SAP AI Core | `sap-ai-core` |
-| Merge Gateway | `merge-gateway` |
-| QiHang | `qihang-ai` |
-| StepFun (China) | `stepfun` |
-| Mallard AI | `mallard` |
-| LMStudio | `lmstudio` |
-| Wallaby | `wallaby` |
-| CommandCode | `commandcode` |
-| AIHubMix | `aihubmix` |
-| APIKO | `apiko` |
-| MiniMax Token Plan (minimax.io) | `minimax-coding-plan` |
-| Groq | `groq` |
-| Lynkr | `lynkr` |
-| Mistral | `mistral` |
-| Wafer | `wafer.ai` |
-| Friendli | `friendli` |
-| PrimaLabs | `primalabs` |
-| AI/ML API | `aimlapi` |
-| Infomaniak | `infomaniak` |
-| Google | `google` |
-| Tenstorrent | `tenstorrent` |
-| Powerspring | `powerspring` |
-| Pendra | `pendra` |
-| NaN | `nan` |
-| Vivgrid | `vivgrid` |
-| xAI | `xai` |
-| Kimi For Coding (kimi.ai) | `kimi-code-plan-global` |
-| Alibaba Coding Plan (China) | `alibaba-coding-plan-cn` |
-| KUAE Cloud Coding Plan | `kuae-cloud-coding-plan` |
-| AKI.IO | `aki-io` |
-| xxapi | `xxapi` |
-| InferAll | `inferall` |
 | Munito AI | `munito` |
-| FrogBot | `frogbot` |
-| StepFun (Global) | `stepfun-ai` |
-| Reflection | `reflection` |
-| Zhipu AI Coding Plan | `zhipuai-coding-plan` |
-| Nvidia | `nvidia` |
-| LowRouter | `lowrouter` |
-| SOKKAN Router | `sokkan` |
-| Jiekou.AI | `jiekou` |
-| evroc | `evroc` |
-| Pareto by Unbiased | `unbiased` |
-| Moonshot AI (China) | `moonshotai-cn` |
-| Cerebras | `cerebras` |
-| Token Harbor | `tokenharbor` |
-| Confidential AI | `confidential-ai` |
-| DotHoosh | `dothoosh` |
-| Fortytwo | `fortytwo` |
-| Subconscious | `subconscious` |
-| Moneo | `moneo` |
-| Tokenify | `tokenify` |
-| Boundless | `boundless` |
-| Inception | `inception` |
-| Charm Hyper | `hyper` |
-| Adzuki AI | `adzuki` |
-| Logits | `logits` |
-| Perplexity Agent | `perplexity-agent` |
-| EBCloud | `ebcloud` |
-| Autarcho | `autarcho` |
-| GreenPT | `greenpt` |
-| Jalapeno Cloud | `jalapeno` |
-| SiliconFlow (China) | `siliconflow-cn` |
-| Bailing | `bailing` |
-| OpenAI | `openai` |
-| Bothub | `bothub` |
-| Z.AI | `zai` |
-| DevPass (LLM Gateway) | `llmgateway` |
-| Synthetic | `synthetic` |
-| Volcengine Ark Coding Plan | `volcengine-coding-plan` |
-| TensorX | `tensorx` |
-| SCX.ai | `scx-ai` |
-| Zhipu AI | `zhipuai` |
-| TokenGo | `tokengo` |
-| Obscurify.ai | `obscurify` |
-| STACKIT | `stackit` |
-| Oathbreaker AI | `oathbreaker` |
-| Deep Infra | `deepinfra` |
-| Cloudflare Workers AI | `cloudflare-workers-ai` |
-| DInference | `dinference` |
-| Sarvam AI | `sarvam` |
-| 50X | `fiftyx` |
-| Hostinger Router | `hostinger-router` |
-| D.Run (China) | `drun` |
-| DigitalOcean | `digitalocean` |
-| cheapaimodel | `cheapaimodel` |
 | MiniMax (minimax.io) | `minimax` |
-| QVAC | `qvac` |
-| AbliteratedLLM | `abliteratedllm` |
-| AnonRouter | `anonrouter` |
-| MiniMax (minimax.cn) | `minimax-cn` |
-| OCI Generative AI | `oci` |
-| Mixlayer | `mixlayer` |
-| Nebius Token Factory | `nebius` |
-| Moark | `moark` |
-| SAGG | `sagg` |
-| AIGROW | `aigrow` |
-| Ambient | `ambient` |
-| Isoquant | `isoquant` |
-| MiniMax Token Plan (minimax.cn) | `minimax-cn-coding-plan` |
-| Tinfoil | `tinfoil` |
-| Inco | `inco` |
-| ZenMux | `zenmux` |
-| Zeldoc | `zeldoc` |
-| HUMAIN | `humain` |
-| SCNet Token Plan | `scnet-token-plan` |
-| Kimchi Inference | `kimchi` |
-| engy | `engy` |
-| AI-ROUTER | `ai-router` |
-| Neon | `neon` |
-| AI Power Grid | `aipg` |
-| EmpirioLabs AI | `empiriolabs` |
-| JZSTOKEN | `jzstoken` |
-| Melious | `melious` |
-| Poe | `poe` |
-| LucidQuery | `lucidquery` |
-| Kilo Gateway | `kilo` |
-| Infersia | `infersia` |
-| SiliconFlow | `siliconflow` |
-| AMD Token Factory (China) | `amd` |
-| Watt Cloud | `watt` |
-| Xiaomi Token Plan (Europe) | `xiaomi-token-plan-ams` |
-| Amazon Bedrock | `amazon-bedrock` |
-| Fireworks AI | `fireworks-ai` |
-| Venice AI | `venice` |
-| IO.NET | `io-net` |
-| Cortecs | `cortecs` |
-| CloudCode.ONE | `cloudcode` |
-| OpenCode | `opencode` |
-| SubQ | `subq` |
-| Vercel AI Gateway | `vercel` |
-| Cohere | `cohere` |
 | Hetzner | `hetzner` |
-| meraGPT | `meragpt` |
-| Runcrate | `runcrate` |
-| ModelScope | `modelscope` |
-| SenseNova (China) | `sensenova` |
-| Requesty | `requesty` |
-| ZeroGPU | `zerogpu` |
-| Qiniu | `qiniu-ai` |
-| Xiaomi Token Plan (China) | `xiaomi-token-plan-cn` |
-| CoralBricks | `coralbricks` |
-| Phala | `phala` |
-| Modal | `modal` |
-| CrossModel | `crossmodel` |
-| Wally | `wally` |
-| Claudinio | `claudinio` |
-| Privatemode | `privatemode-ai` |
-| TokenRouter | `tokenrouter` |
-| ai& | `aiand` |
-| Nodecode | `nodecode` |
-| Phase Router | `phase` |
-| Abacus | `abacus` |
-| Gisoo | `gisoo` |
-| klokintegration.se | `klokintegration` |
-| GitLab Duo | `gitlab` |
-| Zro | `zro` |
-| Tencent Token Plan | `tencent-token-plan` |
-| Cloudflare AI Gateway | `cloudflare-ai-gateway` |
-| Bumo Router | `bumo` |
-| CedarLLM | `cedarllm` |
-| Helicone | `helicone` |
-| Kenari | `kenari` |
-| Tencent Coding Plan (China) | `tencent-coding-plan` |
-| Volcengine Ark | `volcengine` |
-| submodel | `submodel` |
-| Tencent TokenHub | `tencent-tokenhub` |
-| UplinkSwitch | `uplinkswitch` |
-| Kitani | `kitani` |
-| SparrowCodes | `sparrowcodes` |
-| LongCat | `longcat` |
-| Chutes | `chutes` |
-| AMD Token Lab (Global) | `amd-tokenlab` |
-| OVHcloud AI Endpoints | `ovhcloud` |
-| nokeep | `nokeep` |
-| Vertex | `google-vertex` |
-| NeoSmith | `neosmith` |
-| Nova | `nova` |
-| abliteration.ai | `abliteration-ai` |
-| Umans AI Coding Plan | `umans-ai-coding-plan` |
-| Unrestricted | `unrestricted` |
-| Xiaomi Token Plan (Singapore) | `xiaomi-token-plan-sgp` |
-| DeepSeek | `deepseek` |
-| Keln | `keln` |
-| above.dev | `above` |
-| Crusoe | `crusoe` |
-| Alibaba Coding Plan | `alibaba-coding-plan` |
-| Modular | `modular` |
-| Teapot Router | `teapot-router` |
-| Infer by Flow7 | `infer` |
-| OrcaRouter | `orcarouter` |
-| Inceptron | `inceptron` |
-| NanoGPT | `nano-gpt` |
-| Ofox | `ofox` |
-| Alibaba Token Plan | `alibaba-token-plan` |
-| Entrim | `entrim` |
-| Agnes AI | `agnes` |
-| Xpersona | `xpersona` |
-| Inference | `inference` |
-| Adaption | `adaption` |
-| CloudFerro Sherlock | `cloudferro-sherlock` |
-| Poolside | `poolside` |
-| Hugging Face | `huggingface` |
-| Hopper | `hopper` |
-| IteraCompute | `iteracompute` |
-| InferX | `inferx` |
-| Ezkielyna | `ezkielyna` |
-| Meganova | `meganova` |
-| Frequency | `frequency` |
-| Novita AI | `novita-ai` |
-| Alibaba | `alibaba` |
-| CheapestToken | `cheapest-token` |
-| Opper | `opper` |
-| Modelis | `modelis` |
-| Eden AI | `edenai` |
-| Concentrate | `concentrate` |
-| NEAR AI Cloud | `nearai` |
-| Scaleway | `scaleway` |
-| Anthropic | `anthropic` |
-| Sakana AI | `sakana` |
-| Pareto Inference | `pareto` |
-| Together AI | `togetherai` |
-| Aixy | `aixy` |
-| Neuralwatt | `neuralwatt` |
-| Refuseless | `refuseless` |
-| Berget.AI | `berget` |
-| Baseten | `baseten` |
-| Vancine | `vancine` |
-| Perplexity | `perplexity` |
+| D.Run (China) | `drun` |
+| Synthetic | `synthetic` |
+| Azure Cognitive Services | `azure-cognitive-services` |
 | Zenifra | `zenifra` |
-| Z.AI Coding Plan | `zai-coding-plan` |
-| LLM Gateway | `llmgateway-providers` |
-| Databricks | `databricks` |
-| GitHub Copilot | `github-copilot` |
-| HPC-AI | `hpc-ai` |
-| ainetcafe | `ainetcafe` |
-| Liquid Inference | `liquid` |
-| Inferris | `inferris` |
-| Kunavo | `kunavo` |
-| Thinking Machines | `thinkingmachines` |
+| Bothub | `bothub` |
+| Baseten | `baseten` |
+| UncensuredAI | `uncensuredai` |
+| GreenPT | `greenpt` |
+| Claudinio | `claudinio` |
+| Kimi For Coding (kimi.com) | `kimi-code-plan-cn` |
+| InferX | `inferx` |
+| abliteration.ai | `abliteration-ai` |
+| Cerebras | `cerebras` |
 | KoRouter | `korouter` |
-| SandBase | `sandbase` |
 | Vultr | `vultr` |
+| Kenari | `kenari` |
+| Ambient | `ambient` |
+| Alibaba Token Plan (China) | `alibaba-token-plan-cn` |
+| Inference | `inference` |
+| InferAll | `inferall` |
+| nokeep | `nokeep` |
+| ainetcafe | `ainetcafe` |
+| xAI | `xai` |
+| NaN | `nan` |
+| RunInfra | `runinfra` |
+| Inco | `inco` |
+| SiliconFlow | `siliconflow` |
+| LowRouter | `lowrouter` |
+| AbliteratedLLM | `abliteratedllm` |
+| Scaleway | `scaleway` |
+| Azure | `azure` |
+| AMD Token Lab (Global) | `amd-tokenlab` |
+| Reflection | `reflection` |
+| Tenstorrent | `tenstorrent` |
+| Nvidia | `nvidia` |
+| Xiaomi Token Plan (Singapore) | `xiaomi-token-plan-sgp` |
+| CedarLLM | `cedarllm` |
+| AI/ML API | `aimlapi` |
+| RuAPI | `ruapi` |
+| Hostinger Router | `hostinger-router` |
 <!-- PROVIDERS:END -->
 
 ## License
